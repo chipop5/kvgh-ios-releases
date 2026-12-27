@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 220" role="img" aria-label="Minh họa Tin cậy ứng dụng trong Cài đặt iPhone">
+  <defs><style>.t{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',sans-serif}.b{font-weight:700}.m{font-weight:600}</style></defs>
+  <rect width="740" height="220" rx="18" fill="#FAF7F0" stroke="#E5DEC9" stroke-width="1.5"/>
+  <text x="26" y="34" fill="#1A1815" font-size="14" class="t b">Bước bắt buộc cho lần cài đầu trên iPhone (iOS 16 – iOS 18+)</text>
+  <rect x="24" y="50" width="334" height="148" rx="12" fill="#FFFFFF" stroke="#E2D9C2"/>
+  <text x="42" y="76" fill="#9A6B16" font-size="12.5" class="t b">A. Bật Chế độ Nhà phát triển (nếu iOS hỏi)</text>
+  <rect x="42" y="90" width="298" height="32" rx="8" fill="#F7F5F0"/>
+  <text x="54" y="110" fill="#1A1815" font-size="11.5" class="t m">Cài đặt → Quyền riêng tư &amp; Bảo mật</text>
+  <rect x="42" y="130" width="298" height="36" rx="8" fill="#F2F7F5" stroke="#CBE3DB"/>
+  <text x="54" y="152" fill="#17594A" font-size="11.5" class="t b">Chế độ Nhà phát triển → BẬT</text>
+  <rect x="288" y="138" width="40" height="20" rx="10" fill="#17594A"/>
+  <circle cx="318" cy="148" r="8" fill="#FFFFFF"/>
+  <text x="42" y="185" fill="#575046" font-size="10.5" class="t">Khởi động lại máy 1 lần theo hướng dẫn của iPhone.</text>
+
+  <rect x="382" y="50" width="334" height="148" rx="12" fill="#FFFFFF" stroke="#E2D9C2"/>
+  <text x="400" y="76" fill="#17594A" font-size="12.5" class="t b">B. Tin cậy Apple ID của chính bạn</text>
+  <rect x="400" y="90" width="298" height="32" rx="8" fill="#F7F5F0"/>
+  <text x="412" y="110" fill="#1A1815" font-size="11" class="t m">Cài đặt → Cài đặt chung → Quản lý VPN &amp; Thiết bị</text>
+  <rect x="400" y="130" width="298" height="36" rx="8" fill="#FDF8EE" stroke="#E8D8B5"/>
+  <text x="412" y="152" fill="#9A6B16" font-size="11.5" class="t b">Chọn Apple ID của bạn → Bấm “Tin cậy”</text>
+  <text x="400" y="185" fill="#575046" font-size="10.5" class="t">Xong bước này là mở Kiếm Võng Giang Hồ chơi ngay!</text>
+</svg>

@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cài đặt Kiếm Võng Giang Hồ cho iOS (iPhone / iPad)</title>
+  <meta name="description" content="Trang tải và hướng dẫn cài đặt trực tiếp Kiếm Võng Giang Hồ bản iOS (v1.0.17 Build #307, 60,2 MB). Ưu tiên cách miễn phí 100% qua SideStore / Sideloadly.">
+  <meta property="og:title" content="Kiếm Võng Giang Hồ — Cài đặt cho iPhone / iPad">
+  <meta property="og:description" content="Bản iOS v1.0.17 (#307, 60,2 MB). Hướng dẫn từng bước cách miễn phí 100% (SideStore / Sideloadly) và tùy chọn chứng chỉ 1 năm (Feather / ESign).">
+  <meta property="og:image" content="https://chipop5.github.io/kvgh-ios-releases/assets/preview_title.jpg">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+  <style>
+    :root {
+      --bg: #F7F3EA;
+      --paper: #FFFFFF;
+      --paper-soft: #FAF7F0;
+      --ink: #1A1815;
+      --ink-2: #575046;
+      --line: #E5DEC9;
+      --gold: #9A6B16;
+      --gold-dark: #7B530E;
+      --gold-soft: #FDF8EE;
+      --jade: #17594A;
+      --jade-soft: #EEF6F3;
+      --amber-soft: #FEF3C7;
+      --amber-line: #F59E0B;
+      --radius: 16px;
+      --shadow: 0 2px 10px rgba(26, 24, 21, 0.05);
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      overflow-x: hidden;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.58;
+      -webkit-font-smoothing: antialiased;
+    }
+    html { scroll-behavior: smooth; }
+    .wrap {
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 20px 16px 64px;
+    }
+    .hero, .compare, .steps li, .hash-box {
+      min-width: 0;
+    }
+    .hero > *, .compare > *, .steps li > *, .hash-box > * {
+      min-width: 0;
+    }
+    /* Hero */
+    .hero {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 24px;
+      align-items: center;
+    }
+    .app-id {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    .app-icon {
+      width: 72px;
+      height: 72px;
+      border-radius: 17px;
+      border: 1px solid var(--line);
+      box-shadow: 0 6px 16px rgba(26, 24, 21, 0.12);
+      flex-shrink: 0;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--jade);
+      background: var(--jade-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 5px;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(22px, 3.8vw, 31px);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      color: var(--ink-2);
+      font-size: 13.5px;
+      margin-top: 4px;
+    }
+    .lead {
+      margin: 0 0 18px;
+      color: var(--ink-2);
+      font-size: 14.8px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 8px;
+      min-height: 48px;
+      max-width: 100%;
+      padding: 11px 16px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 14.5px;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+    .btn-primary { background: var(--gold); color: #FFFFFF; }
+    .btn-primary:hover { background: var(--gold-dark); }
+    .btn-jade { background: var(--jade); color: #FFFFFF; }
+    .btn-jade:hover { background: #12463A; }
+    .btn-outline {
+      background: var(--paper);
+      color: var(--ink);
+      border-color: var(--line);
+    }
+    .btn-outline:hover { border-color: var(--gold); background: var(--gold-soft); }
+    .btn-sm {
+      min-height: 40px;
+      padding: 8px 13px;
+      font-size: 13.5px;
+      border-radius: 10px;
+    }
+    .cta-hint {
+      margin: 10px 0 0;
+      font-size: 13px;
+      color: var(--ink-2);
+    }
+    .hero-media {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    .hero-img {
+      width: 100%;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      display: block;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+    .hero-caption {
+      font-size: 12px;
+      color: var(--ink-2);
+      text-align: center;
+      margin: -4px 0 0;
+    }
+    /* Save Warning Banner */
+    .warn-banner {
+      margin-top: 18px;
+      background: var(--amber-soft);
+      border: 1.5px solid var(--amber-line);
+      border-radius: var(--radius);
+      padding: 15px 17px;
+      color: #78350F;
+      font-size: 14.2px;
+      overflow-wrap: anywhere;
+    }
+    .warn-banner strong { color: #451A03; }
+    /* Comparison */
+    .compare {
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 14px;
+    }
+    .cmp-card {
+      background: var(--paper);
+      border: 1.5px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+    .cmp-card.free {
+      border-color: var(--jade);
+      background: linear-gradient(180deg, #F4FAF7 0%, #FFFFFF 48%);
+    }
+    .pill {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .pill-free { background: var(--jade); color: #FFFFFF; }
+    .pill-paid { background: #EAE4D3; color: #575046; }
+    .cmp-card h2 {
+      margin: 0 0 6px;
+      font-size: 17.5px;
+      line-height: 1.3;
+    }
+    .cmp-list {
+      margin: 10px 0 0;
+      padding: 0;
+      list-style: none;
+      font-size: 14px;
+      color: var(--ink-2);
+    }
+    .cmp-list li {
+      margin: 5px 0;
+      padding-left: 16px;
+      position: relative;
+    }
+    .cmp-list li::before {
+      content: "•";
+      position: absolute;
+      left: 3px;
+      color: var(--gold);
+      font-weight: 900;
+    }
+    /* Guide Section */
+    .section {
+      margin-top: 24px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+    .section-title {
+      margin: 0 0 6px;
+      font-size: 20px;
+      line-height: 1.25;
+    }
+    .section-sub {
+      margin: 0 0 16px;
+      color: var(--ink-2);
+      font-size: 14.2px;
+    }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      border-bottom: 1.5px solid var(--line);
+      padding-bottom: 12px;
+      margin-bottom: 18px;
+    }
+    .tab-btn {
+      min-height: 44px;
+      padding: 8px 13px;
+      border-radius: 10px;
+      border: 1.5px solid var(--line);
+      background: var(--paper-soft);
+      color: var(--ink-2);
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: left;
+      max-width: 100%;
+    }
+    .tab-btn[aria-selected="true"] {
+      background: var(--jade);
+      color: #FFFFFF;
+      border-color: var(--jade);
+    }
+    .tab-btn.paid-tab[aria-selected="true"] {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #F8E7C1;
+    }
+    .panel { display: none; }
+    .panel.active { display: block; }
+    .guide-img {
+      width: 100%;
+      height: auto;
+      border-radius: 14px;
+      display: block;
+      margin: 12px 0 18px;
+    }
+    .steps {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+    .steps li {
+      background: var(--paper-soft);
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      padding: 14px 15px;
+      display: grid;
+      grid-template-columns: 30px minmax(0, 1fr);
+      gap: 12px;
+      align-items: start;
+    }
+    .step-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--jade);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 13.5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+    }
+    .step-num.gold { background: var(--gold); }
+    .step-body { overflow-wrap: anywhere; }
+    .step-body > strong { display: block; margin-bottom: 4px; font-size: 15px; }
+    .step-body p { margin: 0; font-size: 14px; color: var(--ink-2); }
+    .action-strip {
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .notice-box.paid {
+      margin: 0 0 14px;
+      padding: 13px 15px;
+      border-radius: 12px;
+      background: #FFF7ED;
+      border: 1px solid #FDBA74;
+      font-size: 13.8px;
+      color: #7C2D12;
+    }
+    /* Real screenshots pair inside section */
+    .gallery-pair {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .gallery-pair figure {
+      margin: 0;
+      background: var(--paper-soft);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .gallery-pair img {
+      width: 100%;
+      display: block;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+    .gallery-pair figcaption {
+      padding: 8px 10px;
+      font-size: 12.5px;
+      color: var(--ink-2);
+    }
+    /* Integrity + FAQ */
+    .hash-box {
+      background: var(--paper-soft);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px 15px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+      overflow-wrap: anywhere;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      background: #EFEAD8;
+      padding: 2px 6px;
+      border-radius: 6px;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    details {
+      border-top: 1px solid var(--line);
+      padding: 12px 0;
+    }
+    details:first-of-type { border-top: 0; }
+    summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 14.8px;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    summary::after { content: "+"; font-size: 18px; color: var(--gold); flex-shrink: 0; }
+    details[open] summary::after { content: "−"; }
+    details p { margin: 8px 0 2px; font-size: 14px; color: var(--ink-2); }
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 22px;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--ink);
+      color: #FFFFFF;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 50;
+      max-width: 90vw;
+      text-align: center;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--ink-2);
+      font-size: 13px;
+    }
+    @media (max-width: 780px) {
+      .wrap { padding: 14px 12px 52px; }
+      .hero, .compare, .gallery-pair { grid-template-columns: 1fr; }
+      .hero { padding: 16px; gap: 16px; }
+      .section { padding: 16px 14px; }
+      .cta-row .btn { width: 100%; }
+      .tab-btn { width: 100%; }
+      .action-strip .btn { width: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { transition: none !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <!-- HERO -->
+    <section class="hero" aria-label="Tải Kiếm Võng Giang Hồ iOS">
+      <div>
+        <div class="app-id">
+          <img class="app-icon" src="assets/icon.png" alt="Biểu tượng Kiếm Võng Giang Hồ" width="72" height="72">
+          <div>
+            <span class="eyebrow">iOS 15+ · Miễn phí tải &amp; chơi</span>
+            <h1>Kiếm Võng Giang Hồ</h1>
+            <div class="meta">Phiên bản <strong>v1.0.17 (Build #307)</strong> · Tệp cài gọn <strong>60,2 MB</strong></div>
+          </div>
+        </div>
+        <p class="lead">
+          Cài trực tiếp trên mọi iPhone / iPad với đầy đủ 10 môn phái, cốt truyện Giáng Trần Ký, phó bản, Tống Kim, Hảo Hữu và chơi phòng LAN. Lần mở đầu game tự tải dữ liệu qua Wi-Fi (~1,35 GB), các bản vá mới sau đó tự cập nhật ngay trong game.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-jade" href="sidestore://source?url=https://chipop5.github.io/kvgh-ios-releases/source.json">Mở thẳng bằng SideStore (Miễn phí)</a>
+          <a class="btn btn-primary" href="https://github.com/chipop5/kvgh-ios-releases/releases/download/ios-v1.0.17-b307/KiemVongGiangHo_v1.0.17_b307.ipa">Tải tệp .ipa (60,2 MB)</a>
+        </div>
+        <p class="cta-hint">
+          Bấm <strong>Mở thẳng bằng SideStore</strong> nếu iPhone đã có SideStore. Chưa có SideStore? Xem hướng dẫn <strong>Cách 1 miễn phí 100%</strong> ngay bên dưới (cần máy tính cho lần cài đầu).
+        </p>
+      </div>
+      <div class="hero-media">
+        <img class="hero-img" src="assets/preview_title.jpg" alt="Màn hình đăng nhập Kiếm Võng Giang Hồ trên iOS" loading="eager">
+        <p class="hero-caption">Ảnh chụp thực tế bản iOS v1.0.17 · tự tải dữ liệu &amp; vào game ngay</p>
+      </div>
+    </section>
+
+    <!-- CRITICAL SAVE REMINDER -->
+    <aside class="warn-banner" role="note">
+      <strong>QUAN TRỌNG — GIỮ AN TOÀN NHÂN VẬT:</strong> Khi có bản <code>.ipa</code> mới, hãy <strong>cài đè trực tiếp, tuyệt đối đừng xóa ứng dụng cũ</strong> để giữ nguyên 100% nhân vật và túi đồ. Ngoài ra nên bật <strong>Lưu mây</strong> hoặc xuất tệp <code>.kvghsave</code> trong mục <em>Khôi Phục Nhân Vật</em> (màn hình đăng nhập) để dự phòng khi đổi máy.
+    </aside>
+
+    <!-- HONEST 2-OPTION COMPARISON -->
+    <section class="compare" aria-label="So sánh 2 cách cài đặt">
+      <article class="cmp-card free">
+        <span class="pill pill-free">ƯU TIÊN SỐ 1 · MIỄN PHÍ 100%</span>
+        <h2>Cách 1: Apple ID cá nhân (SideStore / Sideloadly)</h2>
+        <ul class="cmp-list">
+          <li><strong>Chi phí:</strong> 0 đồng, dùng chính Apple ID của bạn, không lo bị khóa đồng loạt.</li>
+          <li><strong>Thời hạn:</strong> <strong>7 ngày gia hạn 1 lần</strong> (SideStore gia hạn 1 chạm ngay trên iPhone qua Wi-Fi).</li>
+          <li><strong>Yêu cầu:</strong> Máy tính Windows/Mac cho lần cài đầu. Apple ID miễn phí giữ được tối đa <strong>3 ứng dụng</strong> cài kiểu này cùng lúc, tính cả SideStore.</li>
+        </ul>
+      </article>
+      <article class="cmp-card">
+        <span class="pill pill-paid">TÙY CHỌN PHỤ · CÓ PHÍ</span>
+        <h2>Cách 2: Chứng chỉ riêng 1 năm (Feather / ESign)</h2>
+        <ul class="cmp-list">
+          <li><strong>Chi phí:</strong> Khoảng <strong>100.000 – 250.000đ / năm</strong> (trả cho bên bán chứng chỉ theo UDID iPhone của bạn; game hoàn toàn miễn phí).</li>
+          <li><strong>Thời hạn:</strong> Dùng <strong>trọn 1 năm</strong>, không cần máy tính, không phải gia hạn 7 ngày.</li>
+          <li><strong>Lưu ý:</strong> Chỉ dùng chứng chỉ UDID cá nhân, <em>không</em> dùng chứng chỉ doanh nghiệp miễn phí chia sẻ trên mạng.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- STEP-BY-STEP ILLUSTRATED GUIDES -->
+    <section class="section" id="huong-dan">
+      <h2 class="section-title">Hướng dẫn cài đặt từng bước</h2>
+      <p class="section-sub">Chọn cách phù hợp với bạn — mặc định chọn <strong>Cách 1A (SideStore — Miễn phí 100%)</strong>.</p>
+
+      <div class="tabs" role="tablist" aria-label="Chọn phương thức cài đặt">
+        <button class="tab-btn" role="tab" id="tab-sidestore" aria-selected="true" aria-controls="panel-sidestore" data-target="panel-sidestore">Cách 1A: SideStore (Miễn phí · Khuyên dùng)</button>
+        <button class="tab-btn" role="tab" id="tab-sideloadly" aria-selected="false" aria-controls="panel-sideloadly" data-target="panel-sideloadly">Cách 1B: Sideloadly (Miễn phí · PC/Mac)</button>
+        <button class="tab-btn paid-tab" role="tab" id="tab-feather" aria-selected="false" aria-controls="panel-feather" data-target="panel-feather">Cách 2: Feather / ESign (Có phí · 1 năm)</button>
+      </div>
+
+      <!-- PANEL 1A: SIDESTORE -->
+      <div class="panel active" id="panel-sidestore" role="tabpanel" aria-labelledby="tab-sidestore">
+        <img class="guide-img" src="assets/step_sidestore.svg" alt="Minh họa 3 bước cài đặt bằng SideStore miễn phí">
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <div class="step-body">
+              <strong>Cài ứng dụng SideStore lần đầu (cần máy tính)</strong>
+              <p>Trên máy tính Windows hoặc Mac, vào trang chính thức của SideStore để cài SideStore lên iPhone bằng Apple ID cá nhân (miễn phí 0đ). Từ đó về sau cài và gia hạn ngay trên iPhone. Thỉnh thoảng, nhất là sau khi nâng cấp iOS, SideStore báo lỗi <em>pairing file</em> thì cắm máy tính làm lại bước ghép đôi một lần, nhân vật không ảnh hưởng.</p>
+              <div class="action-strip">
+                <a class="btn btn-outline btn-sm" href="https://sidestore.io/#get-started" target="_blank" rel="noopener">Mở hướng dẫn cài SideStore (sidestore.io)</a>
+              </div>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <div class="step-body">
+              <strong>Tin cậy Apple ID trên iPhone, rồi mở SideStore</strong>
+              <p>Vào <strong>Cài đặt → Cài đặt chung → Quản lý VPN &amp; Thiết bị</strong> → chọn Apple ID của bạn → bấm <strong>Tin cậy</strong>. (Nếu iPhone báo cần <em>Chế độ Nhà phát triển</em>, vào <strong>Cài đặt → Quyền riêng tư &amp; Bảo mật → Chế độ Nhà phát triển → Bật</strong>, máy khởi động lại một lần.) Sau đó bật VPN mà SideStore hướng dẫn (WireGuard hoặc LocalDevVPN), mở SideStore và đăng nhập Apple ID vừa dùng.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <div class="step-body">
+              <strong>Bấm 1 chạm để thêm nguồn &amp; cài Kiếm Võng Giang Hồ ngay trên iPhone</strong>
+              <p>Mở trang này bằng <strong>Safari trên iPhone</strong>, VPN của SideStore đang bật, rồi bấm nút bên dưới. SideStore sẽ tự mở, thêm nguồn chính thức và cài đúng tệp <code>60,2 MB</code>.</p>
+              <div class="action-strip">
+                <a class="btn btn-jade btn-sm" href="sidestore://source?url=https://chipop5.github.io/kvgh-ios-releases/source.json">Mở thẳng nguồn trong SideStore</a>
+                <a class="btn btn-outline btn-sm" href="sidestore://install?url=https://github.com/chipop5/kvgh-ios-releases/releases/download/ios-v1.0.17-b307/KiemVongGiangHo_v1.0.17_b307.ipa">Cài thẳng tệp .ipa qua SideStore</a>
+                <button class="btn btn-outline btn-sm" type="button" data-copy="https://chipop5.github.io/kvgh-ios-releases/source.json">Sao chép link nguồn JSON</button>
+              </div>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">4</span>
+            <div class="step-body">
+              <strong>Mở game tải dữ liệu &amp; gia hạn 7 ngày ngay trên iPhone</strong>
+              <p>Mở biểu tượng <strong>Kiếm Võng Giang Hồ</strong> trên màn hình chính, chờ tải dữ liệu lần đầu qua Wi-Fi (~1,35 GB, nếu thoát giữa chừng lần sau mở lại sẽ tự tải tiếp phần còn thiếu). Cứ 6–7 ngày mở SideStore bấm <strong>Refresh All</strong> 1 chạm qua Wi-Fi là tiếp tục chơi không mất nhân vật.</p>
+            </div>
+          </li>
+        </ol>
+        <img class="guide-img" src="assets/step_trust_refresh.svg" alt="Minh họa bật Chế độ Nhà phát triển và Tin cậy Apple ID trên iPhone" loading="lazy">
+      </div>
+
+      <!-- PANEL 1B: SIDELOADLY -->
+      <div class="panel" id="panel-sideloadly" role="tabpanel" aria-labelledby="tab-sideloadly">
+        <img class="guide-img" src="assets/step_sideloadly.svg" alt="Minh họa cài tệp .ipa bằng Sideloadly trên máy tính">
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <div class="step-body">
+              <strong>Tải tệp .ipa và phần mềm Sideloadly về máy tính (Windows / macOS)</strong>
+              <p>Hoàn toàn miễn phí. Tải tệp game <code>KiemVongGiangHo_v1.0.17_b307.ipa</code> (60,2 MB) và cài Sideloadly từ trang chủ.</p>
+              <div class="action-strip">
+                <a class="btn btn-primary btn-sm" href="https://github.com/chipop5/kvgh-ios-releases/releases/download/ios-v1.0.17-b307/KiemVongGiangHo_v1.0.17_b307.ipa">Tải tệp .ipa (60,2 MB)</a>
+                <a class="btn btn-outline btn-sm" href="https://sideloadly.io/" target="_blank" rel="noopener">Tải Sideloadly (sideloadly.io)</a>
+              </div>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <div class="step-body">
+              <strong>Cắm cáp iPhone, kéo thả tệp .ipa và bấm Start</strong>
+              <p>Mở Sideloadly, cắm cáp USB nối iPhone với máy tính (bấm <em>Tin cậy</em> trên iPhone nếu hỏi). Kéo thả tệp <code>.ipa</code> vào ô IPA, nhập Apple ID cá nhân của bạn rồi bấm <strong>Start</strong> (~20 giây là xong).</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <div class="step-body">
+              <strong>Tin cậy ứng dụng &amp; bật tự gia hạn 7 ngày qua Wi-Fi</strong>
+              <p>Vào <strong>Cài đặt → Cài đặt chung → Quản lý VPN &amp; Thiết bị</strong> chọn Apple ID của bạn → bấm <strong>Tin cậy</strong>. Trong Sideloadly bật sẵn <em>Wi-Fi Refresh</em> để cứ 7 ngày khi máy tính và iPhone chung Wi-Fi sẽ tự gia hạn ngầm.</p>
+            </div>
+          </li>
+        </ol>
+        <img class="guide-img" src="assets/step_trust_refresh.svg" alt="Minh họa bật Chế độ Nhà phát triển và Tin cậy Apple ID" loading="lazy">
+      </div>
+
+      <!-- PANEL 2: FEATHER / ESIGN -->
+      <div class="panel" id="panel-feather" role="tabpanel" aria-labelledby="tab-feather">
+        <div class="notice-box paid">
+          <strong>Thông báo rõ trước khi dùng Cách 2:</strong> Cách này <strong>tốn phí mua chứng chỉ cá nhân theo UDID iPhone (~100.000 – 250.000đ/năm)</strong> trả trực tiếp cho nhà cung cấp chứng chỉ bên thứ ba (như KravaSign, MapleSign, Signulous…). Nếu bạn không muốn tốn tiền, hãy chọn <strong>Cách 1A (SideStore)</strong> miễn phí 100% ở tab đầu tiên. <strong>Không</strong> dùng chứng chỉ doanh nghiệp miễn phí chia sẻ trên mạng vì Apple thu hồi là mọi máy bị tắt ứng dụng cùng lúc.
+        </div>
+        <img class="guide-img" src="assets/step_feather.svg" alt="Minh họa cài đặt không cần máy tính bằng Feather hoặc ESign">
+        <ol class="steps">
+          <li>
+            <span class="step-num gold">1</span>
+            <div class="step-body">
+              <strong>Chuẩn bị chứng chỉ UDID cá nhân trên Feather hoặc ESign</strong>
+              <p>Cài ứng dụng ký <strong>Feather</strong> (mã nguồn mở, khuyên dùng) hoặc <strong>ESign</strong> trên iPhone và nhập bộ tệp chứng chỉ riêng (<code>.p12</code> + <code>.mobileprovision</code>) gắn đúng UDID máy bạn.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num gold">2</span>
+            <div class="step-body">
+              <strong>Mở thẳng nguồn vào Feather (1 chạm) hoặc tải .ipa cho ESign</strong>
+              <p>Với <strong>Feather</strong>, chỉ cần bấm nút <em>Mở thẳng vào Feather</em> bên dưới để thêm nguồn game. Với <strong>ESign</strong>, tải tệp <code>.ipa</code> (60,2 MB) rồi chọn <em>Chia sẻ → Mở bằng ESign</em>.</p>
+              <div class="action-strip">
+                <a class="btn btn-primary btn-sm" href="feather://source/https://chipop5.github.io/kvgh-ios-releases/source.json">Mở thẳng vào Feather (1 chạm)</a>
+                <a class="btn btn-outline btn-sm" href="https://github.com/chipop5/kvgh-ios-releases/releases/download/ios-v1.0.17-b307/KiemVongGiangHo_v1.0.17_b307.ipa">Tải tệp .ipa cho ESign (60,2 MB)</a>
+                <button class="btn btn-outline btn-sm" type="button" data-copy="https://chipop5.github.io/kvgh-ios-releases/source.json">Sao chép link nguồn JSON</button>
+              </div>
+            </div>
+          </li>
+          <li>
+            <span class="step-num gold">3</span>
+            <div class="step-body">
+              <strong>Bấm Ký &amp; Cài đặt — chơi trọn 1 năm không cần gia hạn 7 ngày</strong>
+              <p>Chọn <strong>Kiếm Võng Giang Hồ</strong> → bấm <strong>Ký (Sign)</strong> → <strong>Cài đặt</strong>. Lần mở đầu kết nối Wi-Fi để game tự tải dữ liệu (~1,35 GB). Khi có bản mới, tải và <strong>cài đè</strong> ngay, tuyệt đối đừng xóa ứng dụng cũ.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- REAL GAMEPLAY PREVIEW + INTEGRITY + FAQ -->
+    <section class="section" aria-label="Hình ảnh trong game, kiểm chứng tệp và câu hỏi thường gặp">
+      <h2 class="section-title">Hình ảnh thực tế &amp; Kiểm chứng tệp .ipa</h2>
+      <p class="section-sub">Tệp <code>.ipa</code> chữ ký trống sạch, đã kiểm định đầy đủ trên bản v1.0.17 Build #307.</p>
+
+      <div class="gallery-pair">
+        <figure>
+          <img src="assets/preview_title.jpg" alt="Màn hình đăng nhập bản iOS" loading="lazy">
+          <figcaption>Màn hình chính sau khi tải gói dữ liệu lần đầu</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/preview_gameplay.jpg" alt="Chiến đấu mượt 120 FPS trong bản iOS" loading="lazy">
+          <figcaption>Treo máy &amp; xuất chiêu mượt mà trên bản iOS v1.0.17</figcaption>
+        </figure>
+      </div>
+
+      <div class="hash-box" style="margin-top:16px">
+        <div>
+          <div><strong>Tệp:</strong> <code>KiemVongGiangHo_v1.0.17_b307.ipa</code> · <strong>63.077.619 byte (60,2 MB)</strong></div>
+          <div style="margin-top:4px"><strong>SHA-256:</strong> <code id="sha-val">ee5d9bf2d5d3221d95b1aeec06099a8ca37aedcaa629ab5300f8f0148b3d5ac0</code></div>
+        </div>
+        <button class="btn btn-outline btn-sm" type="button" data-copy="ee5d9bf2d5d3221d95b1aeec06099a8ca37aedcaa629ab5300f8f0148b3d5ac0">Sao chép SHA-256</button>
+      </div>
+
+      <div style="margin-top:16px">
+        <details open>
+          <summary>Cài bản mới hoặc gia hạn 7 ngày có bị mất nhân vật không?</summary>
+          <p><strong>Không mất.</strong> Chỉ cần bạn <strong>cài đè trực tiếp</strong> (hoặc bấm Refresh trong SideStore) và <strong>không xóa app</strong>, <strong>luôn dùng đúng cách cài và đúng Apple ID của lần đầu</strong>, toàn bộ nhân vật, túi đồ, tiền bạc và Hội viên vẫn giữ nguyên 100%. Nên dùng thêm tính năng <em>Lưu mây</em> hoặc <em>Xuất tệp .kvghsave</em> ở màn hình đăng nhập. Muốn đổi sang cách cài khác hoặc Apple ID khác thì xuất tệp này trước, vì iPhone có thể coi đó là một ứng dụng mới, chưa có nhân vật.</p>
+        </details>
+        <details>
+          <summary>Lần mở đầu tải dữ liệu ~1,35 GB mà bị rớt mạng giữa chừng thì sao?</summary>
+          <p>Ứng dụng tự lưu lại phần đã tải. Bạn chỉ cần nối lại Wi-Fi và bấm <strong>Thử lại</strong> (hoặc mở lại game), game sẽ tự tải tiếp đúng từ chỗ đang dở, không phải tải lại từ đầu.</p>
+        </details>
+        <details>
+          <summary>Mỗi khi game có bản cập nhật mới có phải tải lại tệp .ipa không?</summary>
+          <p><strong>Đa số là không cần.</strong> Game có sẵn cơ chế tự cập nhật mỗi khi bạn mở app (cập nhật nhiệm vụ, sự kiện, cân bằng phái, sửa lỗi). Chỉ khi có nâng cấp lớn ở lõi ứng dụng mới cần tải tệp <code>.ipa</code> mới về cài đè.</p>
+        </details>
+        <details>
+          <summary>Cài song song với bản khác trên cùng iPhone có ảnh hưởng nhau không?</summary>
+          <p><strong>Không ảnh hưởng.</strong> Bản này dùng mã ứng dụng độc lập (<code>com.chipop.kiemvonggiangho.ios</code>), có kho dữ liệu và kênh cập nhật riêng hoàn toàn.</p>
+        </details>
+      </div>
+    </section>
+
+    <footer>
+      Kiếm Võng Giang Hồ iOS · v1.0.17 (Build #307) · Nguồn cài đặt: <a href="source.json" style="color:var(--gold)">source.json</a>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab-btn'));
+      var panels = Array.prototype.slice.call(document.querySelectorAll('.panel'));
+      function activate(targetId) {
+        tabs.forEach(function (b) {
+          var on = b.getAttribute('data-target') === targetId;
+          b.setAttribute('aria-selected', on ? 'true' : 'false');
+        });
+        panels.forEach(function (p) {
+          p.classList.toggle('active', p.id === targetId);
+        });
+      }
+      tabs.forEach(function (b) {
+        b.addEventListener('click', function () { activate(b.getAttribute('data-target')); });
+      });
+      var toast = document.getElementById('toast');
+      var timer;
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(timer);
+        timer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+      }
+      Array.prototype.slice.call(document.querySelectorAll('[data-copy]')).forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var text = btn.getAttribute('data-copy');
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () { showToast('Đã sao chép vào bộ nhớ tạm!'); });
+          } else {
+            var ta = document.createElement('textarea');
+            ta.value = text;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+            showToast('Đã sao chép vào bộ nhớ tạm!');
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

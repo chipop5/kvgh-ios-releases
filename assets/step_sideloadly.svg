@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 240" role="img" aria-label="Minh họa cài đặt bằng Sideloadly trên máy tính Windows hoặc Mac">
+  <defs><style>.t{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',sans-serif}.b{font-weight:700}.m{font-weight:600}</style></defs>
+  <rect width="740" height="240" rx="18" fill="#FAF7F0" stroke="#E5DEC9" stroke-width="1.5"/>
+  <rect x="24" y="24" width="384" height="192" rx="12" fill="#FFFFFF" stroke="#D8CEB6" stroke-width="1.5"/>
+  <rect x="24" y="24" width="384" height="30" rx="12" fill="#F0ECE1"/>
+  <circle cx="42" cy="39" r="5" fill="#E06C5A"/><circle cx="58" cy="39" r="5" fill="#E5B552"/><circle cx="74" cy="39" r="5" fill="#4BA87A"/>
+  <text x="220" y="43" text-anchor="middle" fill="#4A443A" font-size="11.5" class="t b">Sideloadly (Windows / macOS — Miễn phí)</text>
+
+  <rect x="42" y="70" width="84" height="84" rx="12" fill="#FDF8EE" stroke="#9A6B16" stroke-dasharray="4 3" stroke-width="1.5"/>
+  <text x="84" y="106" text-anchor="middle" fill="#9A6B16" font-size="13" class="t b">.IPA</text>
+  <text x="84" y="124" text-anchor="middle" fill="#6E5A35" font-size="9.5" class="t">60,2 MB</text>
+  <text x="84" y="140" text-anchor="middle" fill="#6E5A35" font-size="9" class="t">Kéo thả vào đây</text>
+
+  <text x="142" y="84" fill="#575046" font-size="10.5" class="t m">Thiết bị iPhone / iPad:</text>
+  <rect x="142" y="90" width="248" height="24" rx="6" fill="#F5F3EC" stroke="#E2D9C2"/>
+  <text x="150" y="106" fill="#1A1815" font-size="10.5" class="t">iPhone của bạn (cắm cáp USB / Wi-Fi)</text>
+
+  <text x="142" y="130" fill="#575046" font-size="10.5" class="t m">Apple ID cá nhân (0đ):</text>
+  <rect x="142" y="136" width="248" height="24" rx="6" fill="#F5F3EC" stroke="#E2D9C2"/>
+  <text x="150" y="152" fill="#575046" font-size="10.5" class="t">email-cua-ban@icloud.com</text>
+
+  <rect x="142" y="172" width="110" height="28" rx="8" fill="#17594A"/>
+  <text x="197" y="190" text-anchor="middle" fill="#FFFFFF" font-size="12" class="t b">Bấm Start</text>
+  <text x="264" y="190" fill="#17594A" font-size="10.5" class="t m">✓ Tự cài trong ~20 giây</text>
+
+  <text x="432" y="54" fill="#1A1815" font-size="14" class="t b">3 bước nhanh với Sideloadly</text>
+  <text x="432" y="84" fill="#4A443A" font-size="11.8" class="t">1. Tải Sideloadly (sideloadly.io) &amp; tệp .ipa</text>
+  <text x="432" y="110" fill="#4A443A" font-size="11.8" class="t">2. Cắm cáp iPhone → thả .ipa → Apple ID</text>
+  <text x="432" y="136" fill="#4A443A" font-size="11.8" class="t">3. Bấm Start → Tin cậy trong Cài đặt</text>
+  <rect x="432" y="156" width="284" height="54" rx="10" fill="#F2F7F5" stroke="#CBE3DB"/>
+  <text x="446" y="178" fill="#17594A" font-size="11.5" class="t b">Bật “Wi-Fi Refresh” trong Sideloadly:</text>
+  <text x="446" y="196" fill="#355C52" font-size="10.8" class="t">Mỗi 7 ngày máy tính cùng Wi-Fi tự gia hạn ngầm.</text>
+</svg>
