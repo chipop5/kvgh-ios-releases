@@ -469,7 +469,7 @@
           <a class="btn btn-primary" href="https://github.com/chipop5/kvgh-ios-releases/releases/download/ios-v1.0.17-b307/KiemVongGiangHo_v1.0.17_b307.ipa">Tải tệp .ipa (60,2 MB)</a>
         </div>
         <p class="cta-hint">
-          Bấm <strong>Mở thẳng bằng SideStore</strong> nếu iPhone đã có SideStore. Chưa có SideStore? Xem hướng dẫn <strong>Cách 1 miễn phí 100%</strong> ngay bên dưới (cần máy tính cho lần cài đầu).
+          Bấm <strong>Mở thẳng bằng SideStore</strong> nếu iPhone đã có SideStore. Chưa có SideStore? <a href="#buoc-1-sidestore" style="color:var(--jade);font-weight:700">Tải bộ cài SideStore (iloader) &amp; xem hướng dẫn Cách 1 miễn phí 100%</a> ngay bên dưới (chỉ cần máy tính cho lần cài đầu).
         </p>
       </div>
       <div class="hero-media">
@@ -520,21 +520,28 @@
       <div class="panel active" id="panel-sidestore" role="tabpanel" aria-labelledby="tab-sidestore">
         <img class="guide-img" src="assets/step_sidestore.svg" alt="Minh họa 3 bước cài đặt bằng SideStore miễn phí">
         <ol class="steps">
-          <li>
+          <li id="buoc-1-sidestore">
             <span class="step-num">1</span>
             <div class="step-body">
-              <strong>Cài ứng dụng SideStore lần đầu (cần máy tính)</strong>
-              <p>Trên máy tính Windows hoặc Mac, vào trang chính thức của SideStore để cài SideStore lên iPhone bằng Apple ID cá nhân (miễn phí 0đ). Từ đó về sau cài và gia hạn ngay trên iPhone. Thỉnh thoảng, nhất là sau khi nâng cấp iOS, SideStore báo lỗi <em>pairing file</em> thì cắm máy tính làm lại bước ghép đôi một lần, nhân vật không ảnh hưởng.</p>
+              <strong>Tải &amp; cài SideStore lên iPhone lần đầu qua iloader (cần máy tính)</strong>
+              <p>Tải công cụ chính thức <strong>iloader</strong> của SideStore về máy tính Windows (nhớ cài thêm <strong>iTunes bản từ Apple</strong>) hoặc macOS. Cắm cáp USB nối iPhone vào máy tính (bấm <em>Tin cậy</em> trên iPhone nếu hỏi) → mở <strong>iloader</strong> → đăng nhập Apple ID cá nhân (0đ, <em>phân biệt chữ hoa/thường</em>) → chọn iPhone → bấm <strong>Install SideStore (Stable)</strong>. Công cụ tự cài SideStore và nạp luôn <em>pairing file</em>. (Thỉnh thoảng sau khi nâng cấp iOS, SideStore báo lỗi <em>pairing file</em> thì cắm máy tính chạy lại iloader một lần, nhân vật không ảnh hưởng.)</p>
               <div class="action-strip">
-                <a class="btn btn-outline btn-sm" href="https://sidestore.io/#get-started" target="_blank" rel="noopener">Mở hướng dẫn cài SideStore (sidestore.io)</a>
+                <a class="btn btn-jade btn-sm" href="https://github.com/nab138/iloader/releases/latest/download/iloader-windows-x64.msi" target="_blank" rel="noopener">Tải SideStore / iloader (Windows .msi)</a>
+                <a class="btn btn-jade btn-sm" href="https://github.com/nab138/iloader/releases/latest/download/iloader-darwin-universal.dmg" target="_blank" rel="noopener">Tải SideStore / iloader (macOS .dmg)</a>
+                <a class="btn btn-outline btn-sm" href="https://www.apple.com/itunes/download/win64" target="_blank" rel="noopener">Tải iTunes Windows (Apple)</a>
+                <a class="btn btn-outline btn-sm" href="https://docs.sidestore.io/docs/installation/prerequisites" target="_blank" rel="noopener">Hướng dẫn gốc docs.sidestore.io</a>
               </div>
             </div>
           </li>
           <li>
             <span class="step-num">2</span>
             <div class="step-body">
-              <strong>Tin cậy Apple ID trên iPhone, rồi mở SideStore</strong>
-              <p>Vào <strong>Cài đặt → Cài đặt chung → Quản lý VPN &amp; Thiết bị</strong> → chọn Apple ID của bạn → bấm <strong>Tin cậy</strong>. (Nếu iPhone báo cần <em>Chế độ Nhà phát triển</em>, vào <strong>Cài đặt → Quyền riêng tư &amp; Bảo mật → Chế độ Nhà phát triển → Bật</strong>, máy khởi động lại một lần.) Sau đó bật VPN mà SideStore hướng dẫn (WireGuard hoặc LocalDevVPN), mở SideStore và đăng nhập Apple ID vừa dùng.</p>
+              <strong>Tin cậy Apple ID, cài VPN WireGuard &amp; kích hoạt SideStore trên iPhone</strong>
+              <p>Trên iPhone: vào <strong>Cài đặt → Cài đặt chung → Quản lý VPN &amp; Thiết bị</strong> → chọn Apple ID của bạn → bấm <strong>Tin cậy</strong> (iOS 18+ bấm <em>Cho phép &amp; Khởi động lại</em>). Nếu máy hỏi <em>Chế độ Nhà phát triển</em>, vào <strong>Cài đặt → Quyền riêng tư &amp; Bảo mật → Chế độ Nhà phát triển → Bật</strong>. Tiếp theo cài <strong>WireGuard</strong> từ App Store, tải tệp <code>SideStore.conf</code> bên dưới → mở WireGuard bấm <strong>+ → Create from file or archive</strong> → chọn <code>SideStore.conf</code> rồi <strong>bật VPN SideStore</strong>. Mở SideStore (cho phép Mạng cục bộ) → vào <strong>Settings → User Customizations</strong> bật <strong>EMProxy (WireGuard) Server</strong> → <em>Restart Now</em> → đăng nhập đúng Apple ID vừa dùng → sang mục <strong>My Apps</strong> bấm nút <strong>7 DAYS</strong> cạnh SideStore để hoàn tất. <em>(Nếu máy đã có sẵn LocalDevVPN / StosVPN thì bật luôn và bỏ qua bước WireGuard/EMProxy.)</em></p>
+              <div class="action-strip">
+                <a class="btn btn-outline btn-sm" href="https://apps.apple.com/app/wireguard/id1441195209" target="_blank" rel="noopener">Tải WireGuard (App Store)</a>
+                <a class="btn btn-outline btn-sm" href="https://github.com/SideStore/SideStore/releases/download/0.3.1/SideStore.conf" target="_blank" rel="noopener">Tải tệp SideStore.conf</a>
+              </div>
             </div>
           </li>
           <li>
