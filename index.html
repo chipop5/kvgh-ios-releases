@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Cài đặt Kiếm Võng Giang Hồ cho iOS (iPhone / iPad)</title>
-  <meta name="description" content="Trang tải và hướng dẫn cài đặt trực tiếp Kiếm Võng Giang Hồ bản iOS (v1.0.17 Build #307, 60,2 MB). Ưu tiên cách miễn phí 100% qua SideStore / Sideloadly.">
+  <meta name="description" content="Tải và cài Kiếm Võng Giang Hồ cho iPhone, iPad (v1.0.17, 60,2 MB) bằng ESign. Hướng dẫn từng bước có hình.">
   <meta property="og:title" content="Kiếm Võng Giang Hồ — Cài đặt cho iPhone / iPad">
-  <meta property="og:description" content="Bản iOS v1.0.17 (#307, 60,2 MB). Hướng dẫn từng bước cách miễn phí 100% (SideStore / Sideloadly) và tùy chọn chứng chỉ 1 năm (Feather / ESign).">
+  <meta property="og:description" content="Bản iOS v1.0.17 cài bằng ESign, 13 bước, mỗi bước một hình, không cần máy tính.">
   <meta property="og:image" content="https://chipop5.github.io/kvgh-ios-releases/assets/preview_title.jpg">
   <link rel="icon" type="image/png" href="assets/icon.png">
   <link rel="apple-touch-icon" href="assets/icon.png">
@@ -47,10 +47,10 @@
       margin: 0 auto;
       padding: 20px 16px 64px;
     }
-    .hero, .compare, .steps li, .hash-box {
+    .hero, .steps li {
       min-width: 0;
     }
-    .hero > *, .compare > *, .steps li > *, .hash-box > * {
+    .hero > *, .steps li > * {
       min-width: 0;
     }
     /* Hero */
@@ -132,8 +132,6 @@
     .btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
     .btn-primary { background: var(--gold); color: #FFFFFF; }
     .btn-primary:hover { background: var(--gold-dark); }
-    .btn-jade { background: var(--jade); color: #FFFFFF; }
-    .btn-jade:hover { background: #12463A; }
     .btn-outline {
       background: var(--paper);
       color: var(--ink);
@@ -183,59 +181,6 @@
     }
     .warn-banner strong { color: #451A03; }
     /* Comparison */
-    .compare {
-      margin-top: 20px;
-      display: grid;
-      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-      gap: 14px;
-    }
-    .cmp-card {
-      background: var(--paper);
-      border: 1.5px solid var(--line);
-      border-radius: var(--radius);
-      padding: 18px;
-      box-shadow: var(--shadow);
-    }
-    .cmp-card.free {
-      border-color: var(--jade);
-      background: linear-gradient(180deg, #F4FAF7 0%, #FFFFFF 48%);
-    }
-    .pill {
-      display: inline-block;
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 0.02em;
-      padding: 3px 10px;
-      border-radius: 999px;
-      margin-bottom: 8px;
-    }
-    .pill-free { background: var(--jade); color: #FFFFFF; }
-    .pill-paid { background: #EAE4D3; color: #575046; }
-    .cmp-card h2 {
-      margin: 0 0 6px;
-      font-size: 17.5px;
-      line-height: 1.3;
-    }
-    .cmp-list {
-      margin: 10px 0 0;
-      padding: 0;
-      list-style: none;
-      font-size: 14px;
-      color: var(--ink-2);
-    }
-    .cmp-list li {
-      margin: 5px 0;
-      padding-left: 16px;
-      position: relative;
-    }
-    .cmp-list li::before {
-      content: "•";
-      position: absolute;
-      left: 3px;
-      color: var(--gold);
-      font-weight: 900;
-    }
-    /* Guide Section */
     .section {
       margin-top: 24px;
       background: var(--paper);
@@ -253,46 +198,6 @@
       margin: 0 0 16px;
       color: var(--ink-2);
       font-size: 14.2px;
-    }
-    .tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      border-bottom: 1.5px solid var(--line);
-      padding-bottom: 12px;
-      margin-bottom: 18px;
-    }
-    .tab-btn {
-      min-height: 44px;
-      padding: 8px 13px;
-      border-radius: 10px;
-      border: 1.5px solid var(--line);
-      background: var(--paper-soft);
-      color: var(--ink-2);
-      font-size: 13.5px;
-      font-weight: 700;
-      cursor: pointer;
-      text-align: left;
-      max-width: 100%;
-    }
-    .tab-btn[aria-selected="true"] {
-      background: var(--jade);
-      color: #FFFFFF;
-      border-color: var(--jade);
-    }
-    .tab-btn.paid-tab[aria-selected="true"] {
-      background: var(--ink);
-      border-color: var(--ink);
-      color: #F8E7C1;
-    }
-    .panel { display: none; }
-    .panel.active { display: block; }
-    .guide-img {
-      width: 100%;
-      height: auto;
-      border-radius: 14px;
-      display: block;
-      margin: 12px 0 18px;
     }
     .steps {
       margin: 0;
@@ -324,16 +229,9 @@
       justify-content: center;
       margin-top: 2px;
     }
-    .step-num.gold { background: var(--gold); }
     .step-body { overflow-wrap: anywhere; }
     .step-body > strong { display: block; margin-bottom: 4px; font-size: 15px; }
     .step-body p { margin: 0; font-size: 14px; color: var(--ink-2); }
-    .action-strip {
-      margin-top: 12px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
     .notice-box.paid {
       margin: 0 0 14px;
       padding: 13px 15px;
@@ -382,19 +280,6 @@
     .shots figcaption { padding: 10px 12px; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); }
     @media (max-width: 560px) { .shots { grid-template-columns: 1fr; } .shots img { max-width: 320px; margin: 0 auto; } }
     /* Integrity + FAQ */
-    .hash-box {
-      background: var(--paper-soft);
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 14px 15px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 13px;
-      overflow-wrap: anywhere;
-    }
     code {
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 12px;
@@ -422,25 +307,6 @@
     summary::after { content: "+"; font-size: 18px; color: var(--gold); flex-shrink: 0; }
     details[open] summary::after { content: "−"; }
     details p { margin: 8px 0 2px; font-size: 14px; color: var(--ink-2); }
-    .toast {
-      position: fixed;
-      left: 50%;
-      bottom: 22px;
-      transform: translateX(-50%) translateY(20px);
-      background: var(--ink);
-      color: #FFFFFF;
-      padding: 10px 16px;
-      border-radius: 999px;
-      font-size: 13.5px;
-      font-weight: 600;
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.2s ease, transform 0.2s ease;
-      z-index: 50;
-      max-width: 90vw;
-      text-align: center;
-    }
-    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
     footer {
       margin-top: 28px;
       text-align: center;
@@ -449,12 +315,10 @@
     }
     @media (max-width: 780px) {
       .wrap { padding: 14px 12px 52px; }
-      .hero, .compare, .gallery-pair { grid-template-columns: 1fr; }
+      .hero, .gallery-pair { grid-template-columns: 1fr; }
       .hero { padding: 16px; gap: 16px; }
       .section { padding: 16px 14px; }
       .cta-row .btn { width: 100%; }
-      .tab-btn { width: 100%; }
-      .action-strip .btn { width: 100%; }
     }
     @media (prefers-reduced-motion: reduce) {
       * { transition: none !important; scroll-behavior: auto !important; }
@@ -478,12 +342,11 @@
           Cài trực tiếp trên mọi iPhone / iPad với đầy đủ 10 môn phái, cốt truyện Giáng Trần Ký, phó bản, Tống Kim, Hảo Hữu và chơi phòng LAN. Lần mở đầu game tự tải dữ liệu qua Wi-Fi (~1,35 GB), các bản vá mới sau đó tự cập nhật ngay trong game.
         </p>
         <div class="cta-row">
-          <a class="btn btn-jade" href="sidestore://source?url=https://chipop5.github.io/kvgh-ios-releases/source.json">Mở thẳng bằng SideStore (Miễn phí)</a>
+          <a class="btn btn-primary" href="https://github.com/chipop5/kvgh-ios-releases/releases/download/ios-v1.0.17-b307/KiemVongGiangHo_v1.0.17_b307.ipa">Tải game cho iPhone (60,2 MB)</a>
           <a class="btn btn-outline" href="esign://addsource?url=https://chipop5.github.io/kvgh-ios-releases/esign.json">Mở thẳng bằng ESign</a>
-          <a class="btn btn-primary" href="https://github.com/chipop5/kvgh-ios-releases/releases/download/ios-v1.0.17-b307/KiemVongGiangHo_v1.0.17_b307.ipa">Tải tệp .ipa (60,2 MB)</a>
         </div>
         <p class="cta-hint">
-          Bấm <strong>Mở thẳng bằng SideStore</strong> nếu iPhone đã có SideStore. Chưa có SideStore? <a href="#buoc-1-sidestore" style="color:var(--jade);font-weight:700">Tải bộ cài SideStore (iloader) &amp; xem hướng dẫn Cách 1 miễn phí 100%</a> ngay bên dưới (chỉ cần máy tính cho lần cài đầu). Có chứng chỉ riêng? <a href="#esign-tung-hinh" data-open="panel-feather" style="color:var(--jade);font-weight:700">Xem cách cài bằng ESign từng hình</a>.
+          Nhớ mở trang này bằng <strong>Safari</strong>. Lần đầu cài? <a href="#huong-dan" style="color:var(--jade);font-weight:700">Xem hướng dẫn từng hình</a>, làm theo là được, không cần máy tính.
         </p>
       </div>
       <div class="hero-media">
@@ -497,166 +360,36 @@
       <strong>QUAN TRỌNG — GIỮ AN TOÀN NHÂN VẬT:</strong> Khi có bản <code>.ipa</code> mới, hãy <strong>cài đè trực tiếp, tuyệt đối đừng xóa ứng dụng cũ</strong> để giữ nguyên 100% nhân vật và túi đồ. Ngoài ra nên bật <strong>Lưu mây</strong> hoặc xuất tệp <code>.kvghsave</code> trong mục <em>Khôi Phục Nhân Vật</em> (màn hình đăng nhập) để dự phòng khi đổi máy.
     </aside>
 
-    <!-- HONEST 2-OPTION COMPARISON -->
-    <section class="compare" aria-label="So sánh 2 cách cài đặt">
-      <article class="cmp-card free">
-        <span class="pill pill-free">ƯU TIÊN SỐ 1 · MIỄN PHÍ 100%</span>
-        <h2>Cách 1: Apple ID cá nhân (SideStore / Sideloadly)</h2>
-        <ul class="cmp-list">
-          <li><strong>Chi phí:</strong> 0 đồng, dùng chính Apple ID của bạn, không lo bị khóa đồng loạt.</li>
-          <li><strong>Thời hạn:</strong> <strong>7 ngày gia hạn 1 lần</strong> (SideStore gia hạn 1 chạm ngay trên iPhone qua Wi-Fi).</li>
-          <li><strong>Yêu cầu:</strong> Máy tính Windows/Mac cho lần cài đầu. Apple ID miễn phí giữ được tối đa <strong>3 ứng dụng</strong> cài kiểu này cùng lúc, tính cả SideStore.</li>
-        </ul>
-      </article>
-      <article class="cmp-card">
-        <span class="pill pill-paid">TÙY CHỌN PHỤ · CÓ PHÍ</span>
-        <h2>Cách 2: Chứng chỉ riêng 1 năm (Feather / ESign)</h2>
-        <ul class="cmp-list">
-          <li><strong>Chi phí:</strong> Khoảng <strong>100.000 – 250.000đ / năm</strong> (trả cho bên bán chứng chỉ theo UDID iPhone của bạn; game hoàn toàn miễn phí).</li>
-          <li><strong>Thời hạn:</strong> Dùng <strong>trọn 1 năm</strong>, không cần máy tính, không phải gia hạn 7 ngày.</li>
-          <li><strong>Lưu ý:</strong> Chỉ dùng chứng chỉ UDID cá nhân, <em>không</em> dùng chứng chỉ doanh nghiệp miễn phí chia sẻ trên mạng.</li>
-        </ul>
-      </article>
+    <section class="section" id="chuan-bi">
+      <h2 class="section-title">Trước khi cài, cần có gì?</h2>
+      <ol class="steps">
+        <li>
+          <span class="step-num">1</span>
+          <div class="step-body">
+            <strong>iPhone hoặc iPad chạy iOS 15 trở lên</strong>
+            <p>Còn trống khoảng 3 GB và có Wi-Fi.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">2</span>
+          <div class="step-body">
+            <strong>Ứng dụng ESign và chứng chỉ riêng cho máy của bạn</strong>
+            <p>ESign là ứng dụng giúp cài game không qua App Store. Muốn cài được, ESign cần một chứng chỉ đăng ký đúng iPhone của bạn. Bạn mua ở chỗ bán chứng chỉ iOS, khoảng 100.000 – 250.000đ một năm; họ sẽ hướng dẫn cài ESign và nhập chứng chỉ. Tiền này trả cho bên bán chứng chỉ, <strong>game thì miễn phí</strong>.</p>
+          </div>
+        </li>
+      </ol>
     </section>
 
-    <!-- STEP-BY-STEP ILLUSTRATED GUIDES -->
+    <!-- HƯỚNG DẪN ESIGN TỪNG HÌNH -->
     <section class="section" id="huong-dan">
-      <h2 class="section-title">Hướng dẫn cài đặt từng bước</h2>
-      <p class="section-sub">Chọn cách phù hợp với bạn — mặc định chọn <strong>Cách 1A (SideStore — Miễn phí 100%)</strong>.</p>
+      <h2 class="section-title" id="esign-tung-hinh">Cài bằng ESign: làm theo từng hình</h2>
+      <p class="section-sub">Bấm đúng chỗ <strong>khoanh đỏ</strong> trong hình. Chạm vào hình để xem lớn. Làm lần đầu mất khoảng 5 – 10 phút, tùy tốc độ mạng.</p>
 
-      <div class="tabs" role="tablist" aria-label="Chọn phương thức cài đặt">
-        <button class="tab-btn" role="tab" id="tab-sidestore" aria-selected="true" aria-controls="panel-sidestore" data-target="panel-sidestore">Cách 1A: SideStore (Miễn phí · Khuyên dùng)</button>
-        <button class="tab-btn" role="tab" id="tab-sideloadly" aria-selected="false" aria-controls="panel-sideloadly" data-target="panel-sideloadly">Cách 1B: Sideloadly (Miễn phí · PC/Mac)</button>
-        <button class="tab-btn paid-tab" role="tab" id="tab-feather" aria-selected="false" aria-controls="panel-feather" data-target="panel-feather">Cách 2: Feather / ESign (Có phí · 1 năm)</button>
-      </div>
-
-      <!-- PANEL 1A: SIDESTORE -->
-      <div class="panel active" id="panel-sidestore" role="tabpanel" aria-labelledby="tab-sidestore">
-        <img class="guide-img" src="assets/step_sidestore.svg" alt="Minh họa 3 bước cài đặt bằng SideStore miễn phí">
-        <ol class="steps">
-          <li id="buoc-1-sidestore">
-            <span class="step-num">1</span>
-            <div class="step-body">
-              <strong>Tải &amp; cài SideStore lên iPhone lần đầu qua iloader (cần máy tính)</strong>
-              <p>Tải công cụ chính thức <strong>iloader</strong> của SideStore về máy tính Windows (nhớ cài thêm <strong>iTunes bản từ Apple</strong>) hoặc macOS. Cắm cáp USB nối iPhone vào máy tính (bấm <em>Tin cậy</em> trên iPhone nếu hỏi) → mở <strong>iloader</strong> → đăng nhập Apple ID cá nhân (0đ, <em>phân biệt chữ hoa/thường</em>) → chọn iPhone → bấm <strong>Install SideStore (Stable)</strong>. Công cụ tự cài SideStore và nạp luôn <em>pairing file</em>. (Thỉnh thoảng sau khi nâng cấp iOS, SideStore báo lỗi <em>pairing file</em> thì cắm máy tính chạy lại iloader một lần, nhân vật không ảnh hưởng.)</p>
-              <div class="action-strip">
-                <a class="btn btn-jade btn-sm" href="https://github.com/nab138/iloader/releases/latest/download/iloader-windows-x64.msi" target="_blank" rel="noopener">Tải SideStore / iloader (Windows .msi)</a>
-                <a class="btn btn-jade btn-sm" href="https://github.com/nab138/iloader/releases/latest/download/iloader-darwin-universal.dmg" target="_blank" rel="noopener">Tải SideStore / iloader (macOS .dmg)</a>
-                <a class="btn btn-outline btn-sm" href="https://www.apple.com/itunes/download/win64" target="_blank" rel="noopener">Tải iTunes Windows (Apple)</a>
-                <a class="btn btn-outline btn-sm" href="https://docs.sidestore.io/docs/installation/prerequisites" target="_blank" rel="noopener">Hướng dẫn gốc docs.sidestore.io</a>
-              </div>
-            </div>
-          </li>
-          <li>
-            <span class="step-num">2</span>
-            <div class="step-body">
-              <strong>Tin cậy Apple ID, cài VPN WireGuard &amp; kích hoạt SideStore trên iPhone</strong>
-              <p>Trên iPhone: vào <strong>Cài đặt → Cài đặt chung → Quản lý VPN &amp; Thiết bị</strong> → chọn Apple ID của bạn → bấm <strong>Tin cậy</strong> (iOS 18+ bấm <em>Cho phép &amp; Khởi động lại</em>). Nếu máy hỏi <em>Chế độ Nhà phát triển</em>, vào <strong>Cài đặt → Quyền riêng tư &amp; Bảo mật → Chế độ Nhà phát triển → Bật</strong>. Tiếp theo cài <strong>WireGuard</strong> từ App Store, tải tệp <code>SideStore.conf</code> bên dưới → mở WireGuard bấm <strong>+ → Create from file or archive</strong> → chọn <code>SideStore.conf</code> rồi <strong>bật VPN SideStore</strong>. Mở SideStore (cho phép Mạng cục bộ) → vào <strong>Settings → User Customizations</strong> bật <strong>EMProxy (WireGuard) Server</strong> → <em>Restart Now</em> → đăng nhập đúng Apple ID vừa dùng → sang mục <strong>My Apps</strong> bấm nút <strong>7 DAYS</strong> cạnh SideStore để hoàn tất. <em>(Nếu máy đã có sẵn LocalDevVPN / StosVPN thì bật luôn và bỏ qua bước WireGuard/EMProxy.)</em></p>
-              <div class="action-strip">
-                <a class="btn btn-outline btn-sm" href="https://apps.apple.com/app/wireguard/id1441195209" target="_blank" rel="noopener">Tải WireGuard (App Store)</a>
-                <a class="btn btn-outline btn-sm" href="https://github.com/SideStore/SideStore/releases/download/0.3.1/SideStore.conf" target="_blank" rel="noopener">Tải tệp SideStore.conf</a>
-              </div>
-            </div>
-          </li>
-          <li>
-            <span class="step-num">3</span>
-            <div class="step-body">
-              <strong>Bấm 1 chạm để thêm nguồn &amp; cài Kiếm Võng Giang Hồ ngay trên iPhone</strong>
-              <p>Mở trang này bằng <strong>Safari trên iPhone</strong>, VPN của SideStore đang bật, rồi bấm nút bên dưới. SideStore sẽ tự mở, thêm nguồn chính thức và cài đúng tệp <code>60,2 MB</code>.</p>
-              <div class="action-strip">
-                <a class="btn btn-jade btn-sm" href="sidestore://source?url=https://chipop5.github.io/kvgh-ios-releases/source.json">Mở thẳng nguồn trong SideStore</a>
-                <a class="btn btn-outline btn-sm" href="sidestore://install?url=https://github.com/chipop5/kvgh-ios-releases/releases/download/ios-v1.0.17-b307/KiemVongGiangHo_v1.0.17_b307.ipa">Cài thẳng tệp .ipa qua SideStore</a>
-                <button class="btn btn-outline btn-sm" type="button" data-copy="https://chipop5.github.io/kvgh-ios-releases/source.json">Sao chép link nguồn JSON</button>
-              </div>
-            </div>
-          </li>
-          <li>
-            <span class="step-num">4</span>
-            <div class="step-body">
-              <strong>Mở game tải dữ liệu &amp; gia hạn 7 ngày ngay trên iPhone</strong>
-              <p>Mở biểu tượng <strong>Kiếm Võng Giang Hồ</strong> trên màn hình chính, chờ tải dữ liệu lần đầu qua Wi-Fi (~1,35 GB, nếu thoát giữa chừng lần sau mở lại sẽ tự tải tiếp phần còn thiếu). Cứ 6–7 ngày mở SideStore bấm <strong>Refresh All</strong> 1 chạm qua Wi-Fi là tiếp tục chơi không mất nhân vật.</p>
-            </div>
-          </li>
-        </ol>
-        <img class="guide-img" src="assets/step_trust_refresh.svg" alt="Minh họa bật Chế độ Nhà phát triển và Tin cậy Apple ID trên iPhone" loading="lazy">
-      </div>
-
-      <!-- PANEL 1B: SIDELOADLY -->
-      <div class="panel" id="panel-sideloadly" role="tabpanel" aria-labelledby="tab-sideloadly">
-        <img class="guide-img" src="assets/step_sideloadly.svg" alt="Minh họa cài tệp .ipa bằng Sideloadly trên máy tính">
-        <ol class="steps">
-          <li>
-            <span class="step-num">1</span>
-            <div class="step-body">
-              <strong>Tải tệp .ipa và phần mềm Sideloadly về máy tính (Windows / macOS)</strong>
-              <p>Hoàn toàn miễn phí. Tải tệp game <code>KiemVongGiangHo_v1.0.17_b307.ipa</code> (60,2 MB) và cài Sideloadly từ trang chủ.</p>
-              <div class="action-strip">
-                <a class="btn btn-primary btn-sm" href="https://github.com/chipop5/kvgh-ios-releases/releases/download/ios-v1.0.17-b307/KiemVongGiangHo_v1.0.17_b307.ipa">Tải tệp .ipa (60,2 MB)</a>
-                <a class="btn btn-outline btn-sm" href="https://sideloadly.io/" target="_blank" rel="noopener">Tải Sideloadly (sideloadly.io)</a>
-              </div>
-            </div>
-          </li>
-          <li>
-            <span class="step-num">2</span>
-            <div class="step-body">
-              <strong>Cắm cáp iPhone, kéo thả tệp .ipa và bấm Start</strong>
-              <p>Mở Sideloadly, cắm cáp USB nối iPhone với máy tính (bấm <em>Tin cậy</em> trên iPhone nếu hỏi). Kéo thả tệp <code>.ipa</code> vào ô IPA, nhập Apple ID cá nhân của bạn rồi bấm <strong>Start</strong> (~20 giây là xong).</p>
-            </div>
-          </li>
-          <li>
-            <span class="step-num">3</span>
-            <div class="step-body">
-              <strong>Tin cậy ứng dụng &amp; bật tự gia hạn 7 ngày qua Wi-Fi</strong>
-              <p>Vào <strong>Cài đặt → Cài đặt chung → Quản lý VPN &amp; Thiết bị</strong> chọn Apple ID của bạn → bấm <strong>Tin cậy</strong>. Trong Sideloadly bật sẵn <em>Wi-Fi Refresh</em> để cứ 7 ngày khi máy tính và iPhone chung Wi-Fi sẽ tự gia hạn ngầm.</p>
-            </div>
-          </li>
-        </ol>
-        <img class="guide-img" src="assets/step_trust_refresh.svg" alt="Minh họa bật Chế độ Nhà phát triển và Tin cậy Apple ID" loading="lazy">
-      </div>
-
-      <!-- PANEL 2: FEATHER / ESIGN -->
-      <div class="panel" id="panel-feather" role="tabpanel" aria-labelledby="tab-feather">
-        <div class="notice-box paid">
-          <strong>Thông báo rõ trước khi dùng Cách 2:</strong> Cách này <strong>tốn phí mua chứng chỉ cá nhân theo UDID iPhone (~100.000 – 250.000đ/năm)</strong> trả trực tiếp cho nhà cung cấp chứng chỉ bên thứ ba (như KravaSign, MapleSign, Signulous…). Nếu bạn không muốn tốn tiền, hãy chọn <strong>Cách 1A (SideStore)</strong> miễn phí 100% ở tab đầu tiên. <strong>Không</strong> dùng chứng chỉ doanh nghiệp miễn phí chia sẻ trên mạng vì Apple thu hồi là mọi máy bị tắt ứng dụng cùng lúc.
-        </div>
-        <img class="guide-img" src="assets/step_feather.svg" alt="Minh họa cài đặt không cần máy tính bằng Feather hoặc ESign">
-        <ol class="steps">
-          <li>
-            <span class="step-num gold">1</span>
-            <div class="step-body">
-              <strong>Chuẩn bị chứng chỉ UDID cá nhân trên Feather hoặc ESign</strong>
-              <p>Cài ứng dụng ký <strong>Feather</strong> (mã nguồn mở, khuyên dùng) hoặc <strong>ESign</strong> trên iPhone và nhập bộ tệp chứng chỉ riêng (<code>.p12</code> + <code>.mobileprovision</code>) gắn đúng UDID máy bạn.</p>
-            </div>
-          </li>
-          <li>
-            <span class="step-num gold">2</span>
-            <div class="step-body">
-              <strong>Mở thẳng nguồn game vào Feather hoặc ESign</strong>
-              <p>Với <strong>Feather</strong>, chỉ cần bấm nút <em>Mở thẳng vào Feather</em> bên dưới để thêm nguồn game. Với <strong>ESign</strong>, mở trang này bằng <strong>Safari</strong>, bấm <em>Mở thẳng vào ESign</em> và đồng ý thêm nguồn, rồi vào kho ứng dụng trong ESign để tải <strong>Kiếm Võng Giang Hồ</strong>. Nếu nút không chạy: tải tệp <code>.ipa</code> (60,2 MB) rồi chọn <em>Chia sẻ → Mở bằng ESign</em>.</p>
-              <div class="action-strip">
-                <a class="btn btn-primary btn-sm" href="feather://source/https://chipop5.github.io/kvgh-ios-releases/source.json">Mở thẳng vào Feather (1 chạm)</a>
-                <a class="btn btn-primary btn-sm" href="esign://addsource?url=https://chipop5.github.io/kvgh-ios-releases/esign.json">Mở thẳng vào ESign</a>
-                <a class="btn btn-outline btn-sm" href="https://github.com/chipop5/kvgh-ios-releases/releases/download/ios-v1.0.17-b307/KiemVongGiangHo_v1.0.17_b307.ipa">Tải tệp .ipa (60,2 MB)</a>
-                <button class="btn btn-outline btn-sm" type="button" data-copy="https://chipop5.github.io/kvgh-ios-releases/source.json">Chép link nguồn Feather</button>
-                <button class="btn btn-outline btn-sm" type="button" data-copy="https://chipop5.github.io/kvgh-ios-releases/esign.json">Chép link nguồn ESign</button>
-              </div>
-            </div>
-          </li>
-          <li>
-            <span class="step-num gold">3</span>
-            <div class="step-body">
-              <strong>Bấm Ký &amp; Cài đặt — chơi trọn 1 năm không cần gia hạn 7 ngày</strong>
-              <p>Chọn <strong>Kiếm Võng Giang Hồ</strong> → bấm <strong>Ký (Sign)</strong> → <strong>Cài đặt</strong>. Lần mở đầu kết nối Wi-Fi để game tự tải dữ liệu (~1,35 GB). Khi có bản mới, tải và <strong>cài đè</strong> ngay, tuyệt đối đừng xóa ứng dụng cũ. Khi ký, <strong>giữ nguyên mã ứng dụng</strong> (<code>com.chipop.kiemvonggiangho.ios</code>) để lần sau cài đè còn nhận ra nhân vật.</p>
-            </div>
-          </li>
-        </ol>
-
-        <h3 id="esign-tung-hinh" class="shot-title">Cài bằng ESign: làm theo từng hình</h3>
-        <p class="section-sub">Cần có sẵn ESign và chứng chỉ riêng đã nhập vào ESign. Chỗ cần bấm được khoanh đỏ, chạm vào hình để xem lớn.</p>
-        <div class="shots">
+      <h3 class="shot-title">Phần 1 · Tải game về máy</h3>
+      <div class="shots">
           <figure>
             <a href="assets/esign/buoc_01.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_01.jpg" alt="Bước 1: Tải tệp game" loading="lazy"></a>
-            <figcaption><strong>1. Tải tệp game</strong><br>Mở trang này bằng <strong>Safari</strong>, bấm <strong>Tải tệp .ipa</strong>. Nếu iPhone hỏi “Mở trong GitHub?” thì bấm <strong>Hủy</strong>.</figcaption>
+            <figcaption><strong>1. Tải tệp game</strong><br>Mở trang này bằng <strong>Safari</strong>, bấm <strong>Tải game cho iPhone</strong>. Nếu iPhone hỏi “Mở trong GitHub?” thì bấm <strong>Hủy</strong>.</figcaption>
           </figure>
           <figure>
             <a href="assets/esign/buoc_02.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_02.jpg" alt="Bước 2: Xác nhận tải" loading="lazy"></a>
@@ -666,6 +399,10 @@
             <a href="assets/esign/buoc_03.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_03.jpg" alt="Bước 3: Mở chỗ chứa tệp" loading="lazy"></a>
             <figcaption><strong>3. Mở chỗ chứa tệp</strong><br>Đợi tải xong, mở danh sách <strong>Bản tải về</strong> của Safari rồi bấm <strong>kính lúp</strong> cạnh tệp game.</figcaption>
           </figure>
+      </div>
+
+      <h3 class="shot-title">Phần 2 · Đưa game vào ESign</h3>
+      <div class="shots">
           <figure>
             <a href="assets/esign/buoc_04.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_04.jpg" alt="Bước 4: Nhấn giữ tệp" loading="lazy"></a>
             <figcaption><strong>4. Nhấn giữ tệp</strong><br>Nhấn giữ tệp game, chọn <strong>Mở bằng</strong>.</figcaption>
@@ -678,6 +415,10 @@
             <a href="assets/esign/buoc_06.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_06.jpg" alt="Bước 6: Nhập vào thư viện" loading="lazy"></a>
             <figcaption><strong>6. Nhập vào thư viện</strong><br>Bấm vào tệp game, chọn <strong>Nhập vào thư viện</strong>.</figcaption>
           </figure>
+      </div>
+
+      <h3 class="shot-title">Phần 3 · Ký và cài</h3>
+      <div class="shots">
           <figure>
             <a href="assets/esign/buoc_07.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_07.jpg" alt="Bước 7: Chọn Ký" loading="lazy"></a>
             <figcaption><strong>7. Chọn Ký</strong><br>Sang mục <strong>Ứng dụng</strong> ở dưới, bấm vào game, chọn <strong>Ký</strong>.</figcaption>
@@ -694,6 +435,10 @@
             <a href="assets/esign/buoc_10.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_10.jpg" alt="Bước 10: Đồng ý cài" loading="lazy"></a>
             <figcaption><strong>10. Đồng ý cài</strong><br>iPhone hỏi lại, bấm <strong>Cài đặt</strong> lần nữa.</figcaption>
           </figure>
+      </div>
+
+      <h3 class="shot-title">Phần 4 · Mở game</h3>
+      <div class="shots">
           <figure>
             <a href="assets/esign/buoc_11.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_11.jpg" alt="Bước 11: Mở game" loading="lazy"></a>
             <figcaption><strong>11. Mở game</strong><br>Ra màn hình chính, đợi biểu tượng hiện đủ rồi bấm vào.</figcaption>
@@ -706,7 +451,21 @@
             <a href="assets/esign/buoc_13.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_13.jpg" alt="Bước 13: Vào chơi" loading="lazy"></a>
             <figcaption><strong>13. Vào chơi</strong><br>Bấm <strong>Bắt đầu trò chơi</strong>.</figcaption>
           </figure>
-        </div>
+      </div>
+
+      <h3 class="shot-title">Bị vướng thì làm sao?</h3>
+      <details>
+        <summary>Bấm vào game mà iPhone đòi bật Chế độ nhà phát triển</summary>
+        <p>Vào <strong>Cài đặt → Quyền riêng tư &amp; Bảo mật → Chế độ nhà phát triển</strong>, bật lên rồi khởi động lại máy.</p>
+      </details>
+      <details>
+        <summary>Bấm nút tải mà không thấy tải gì</summary>
+        <p>Bạn đang mở trang trong Facebook, Messenger hoặc Zalo. Hãy mở lại trang này bằng <strong>Safari</strong>.</p>
+      </details>
+      <details>
+        <summary>ESign báo ký hoặc cài không thành công</summary>
+        <p>Thường là do chứng chỉ hết hạn, bị thu hồi hoặc không đúng máy của bạn. Nhắn chỗ bán chứng chỉ kiểm lại, rồi làm lại từ Phần 3.</p>
+      </details>
         <div class="notice-box paid" style="margin-top:16px">
           <strong>Thấy màn hình “Sẵn sàng cài đặt hồ sơ” ghi tên một công ty lạ?</strong> Đó là chứng chỉ của công ty khác, không phải của bạn. Bấm <strong>Không cài đặt</strong>: Apple thu hồi lúc nào là ESign và game ngừng mở lúc đó, cài lại có thể mất nhân vật.
           <div class="shots" style="margin-top:12px">
@@ -714,13 +473,11 @@
             <figure><img src="assets/esign/canh_bao_2.jpg" alt="Hộp hỏi có chắc muốn cài đặt hồ sơ của một công ty lạ" loading="lazy"><figcaption>Chọn <strong>Không cài đặt</strong></figcaption></figure>
           </div>
         </div>
-      </div>
     </section>
 
     <!-- REAL GAMEPLAY PREVIEW + INTEGRITY + FAQ -->
     <section class="section" aria-label="Hình ảnh trong game, kiểm chứng tệp và câu hỏi thường gặp">
-      <h2 class="section-title">Hình ảnh thực tế &amp; Kiểm chứng tệp .ipa</h2>
-      <p class="section-sub">Tệp <code>.ipa</code> chữ ký trống sạch, đã kiểm định đầy đủ trên bản v1.0.17 Build #307.</p>
+      <h2 class="section-title">Hình trong game &amp; hỏi đáp</h2>
 
       <div class="gallery-pair">
         <figure>
@@ -733,18 +490,11 @@
         </figure>
       </div>
 
-      <div class="hash-box" style="margin-top:16px">
-        <div>
-          <div><strong>Tệp:</strong> <code>KiemVongGiangHo_v1.0.17_b307.ipa</code> · <strong>63.077.619 byte (60,2 MB)</strong></div>
-          <div style="margin-top:4px"><strong>SHA-256:</strong> <code id="sha-val">ee5d9bf2d5d3221d95b1aeec06099a8ca37aedcaa629ab5300f8f0148b3d5ac0</code></div>
-        </div>
-        <button class="btn btn-outline btn-sm" type="button" data-copy="ee5d9bf2d5d3221d95b1aeec06099a8ca37aedcaa629ab5300f8f0148b3d5ac0">Sao chép SHA-256</button>
-      </div>
 
       <div style="margin-top:16px">
         <details open>
-          <summary>Cài bản mới hoặc gia hạn 7 ngày có bị mất nhân vật không?</summary>
-          <p><strong>Không mất.</strong> Chỉ cần bạn <strong>cài đè trực tiếp</strong> (hoặc bấm Refresh trong SideStore) và <strong>không xóa app</strong>, <strong>luôn dùng đúng cách cài và đúng Apple ID của lần đầu</strong>, toàn bộ nhân vật, túi đồ, tiền bạc và Hội viên vẫn giữ nguyên 100%. Nên dùng thêm tính năng <em>Lưu mây</em> hoặc <em>Xuất tệp .kvghsave</em> ở màn hình đăng nhập. Muốn đổi sang cách cài khác hoặc Apple ID khác thì xuất tệp này trước, vì iPhone có thể coi đó là một ứng dụng mới, chưa có nhân vật.</p>
+          <summary>Cài bản mới có bị mất nhân vật không?</summary>
+          <p><strong>Không mất</strong>, nếu bạn <strong>cài đè</strong> lên bản cũ và dùng đúng chứng chỉ cũ. Đừng xóa game trước khi cài. Sắp đổi chứng chỉ thì vào màn hình đăng nhập, mở <strong>Khôi Phục Nhân Vật</strong>, xuất tệp nhân vật ra cất trước, vì iPhone có thể bắt xóa bản cũ mới cho cài.</p>
         </details>
         <details>
           <summary>Lần mở đầu tải dữ liệu ~1,35 GB mà bị rớt mạng giữa chừng thì sao?</summary>
@@ -762,62 +512,9 @@
     </section>
 
     <footer>
-      Kiếm Võng Giang Hồ iOS · v1.0.17 (Build #307) · Nguồn cài đặt: <a href="source.json" style="color:var(--gold)">source.json</a>
+      Kiếm Võng Giang Hồ iOS · v1.0.17 (Build #307)
     </footer>
   </main>
 
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-  <script>
-    (function () {
-      var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab-btn'));
-      var panels = Array.prototype.slice.call(document.querySelectorAll('.panel'));
-      function activate(targetId) {
-        tabs.forEach(function (b) {
-          var on = b.getAttribute('data-target') === targetId;
-          b.setAttribute('aria-selected', on ? 'true' : 'false');
-        });
-        panels.forEach(function (p) {
-          p.classList.toggle('active', p.id === targetId);
-        });
-      }
-      tabs.forEach(function (b) {
-        b.addEventListener('click', function () { activate(b.getAttribute('data-target')); });
-      });
-      function openTo(targetId, anchor) {
-        activate(targetId);
-        var el = document.getElementById(anchor);
-        if (el) el.scrollIntoView();
-      }
-      Array.prototype.slice.call(document.querySelectorAll('[data-open]')).forEach(function (a) {
-        a.addEventListener('click', function (e) { e.preventDefault(); openTo(a.getAttribute('data-open'), 'esign-tung-hinh'); });
-      });
-      if (location.hash === '#esign-tung-hinh') openTo('panel-feather', 'esign-tung-hinh');
-      var toast = document.getElementById('toast');
-      var timer;
-      function showToast(msg) {
-        toast.textContent = msg;
-        toast.classList.add('show');
-        clearTimeout(timer);
-        timer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
-      }
-      Array.prototype.slice.call(document.querySelectorAll('[data-copy]')).forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          var text = btn.getAttribute('data-copy');
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(text).then(function () { showToast('Đã sao chép vào bộ nhớ tạm!'); });
-          } else {
-            var ta = document.createElement('textarea');
-            ta.value = text;
-            document.body.appendChild(ta);
-            ta.select();
-            document.execCommand('copy');
-            document.body.removeChild(ta);
-            showToast('Đã sao chép vào bộ nhớ tạm!');
-          }
-        });
-      });
-    })();
-  </script>
 </body>
 </html>
