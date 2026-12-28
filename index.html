@@ -276,7 +276,8 @@
       align-items: start;
     }
     .shots figure { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
-    .shots img { width: 100%; display: block; }
+    .shots img { width: 100%; display: block; pointer-events: none; }
+    .shots figure::before { content: "HÌNH MẪU · không bấm vào đây"; display: block; padding: 6px 12px; background: #FEF3C7; color: #92400E; font-size: 12px; font-weight: 700; }
     .shots figcaption { padding: 10px 12px; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); }
     @media (max-width: 560px) { .shots { grid-template-columns: 1fr; } .shots img { max-width: 320px; margin: 0 auto; } }
     /* Integrity + FAQ */
@@ -383,45 +384,46 @@
     <!-- HƯỚNG DẪN ESIGN TỪNG HÌNH -->
     <section class="section" id="huong-dan">
       <h2 class="section-title" id="esign-tung-hinh">Cài bằng ESign: làm theo từng hình</h2>
-      <p class="section-sub">Bấm đúng chỗ <strong>khoanh đỏ</strong> trong hình. Chạm vào hình để xem lớn. Riêng phần cài game mất khoảng 5 – 10 phút, tùy tốc độ mạng.</p>
+      <p class="section-sub">Bấm đúng chỗ <strong>khoanh đỏ</strong> trong hình. Hình chỉ để xem, bạn bấm trên máy của mình. Riêng phần cài game mất khoảng 5 – 10 phút, tùy tốc độ mạng.</p>
 
       <h3 class="shot-title" id="cai-esign">Phần A · Cài ESign trước (chỉ làm một lần)</h3>
       <p class="section-sub">Phải có ESign chạy được thì mới cài game được. Đã có ESign và chứng chỉ rồi thì <a href="#cai-game" style="color:var(--jade);font-weight:700">bỏ qua, xuống Phần B</a>. Hình chụp từ iPhone thật, tên chứng chỉ đã được che; chữ trên máy bạn có thể hơi khác.</p>
+      <div class="notice-box paid"><strong>Lấy ESign ở đâu?</strong> Trang này không có nút tải ESign. Link cài ESign do <strong>nơi bán chứng chỉ</strong> gửi riêng cho máy của bạn. Nhận được link rồi thì làm theo từ A1.</div>
       <div class="shots">
           <figure>
-            <a href="assets/esign/A1.jpg" target="_blank" rel="noopener"><img src="assets/esign/A1.jpg" alt="Bước A1: Cài ESign" loading="lazy"></a>
+            <img src="assets/esign/A1.jpg" alt="Bước A1: Cài ESign" loading="lazy">
             <figcaption><strong>A1. Cài ESign</strong><br>Mở link cài ESign nơi bán gửi bằng <strong>Safari</strong>, bấm <strong>Cài đặt</strong>.</figcaption>
           </figure>
           <figure>
-            <a href="assets/esign/A2.jpg" target="_blank" rel="noopener"><img src="assets/esign/A2.jpg" alt="Bước A2: Bấm mở ESign" loading="lazy"></a>
+            <img src="assets/esign/A2.jpg" alt="Bước A2: Bấm mở ESign" loading="lazy">
             <figcaption><strong>A2. Bấm mở ESign</strong><br>Ra màn hình chính, đợi biểu tượng hiện đủ rồi bấm vào. Mở được luôn thì nhảy tới A8.</figcaption>
           </figure>
           <figure>
-            <a href="assets/esign/A3.jpg" target="_blank" rel="noopener"><img src="assets/esign/A3.jpg" alt="Bước A3: Báo “không được tin cậy”" loading="lazy"></a>
+            <img src="assets/esign/A3.jpg" alt="Bước A3: Báo “không được tin cậy”" loading="lazy">
             <figcaption><strong>A3. Báo “không được tin cậy”</strong><br>Lần đầu hay gặp, không phải máy hỏng. Bấm <strong>Hủy</strong> rồi làm tiếp.</figcaption>
           </figure>
           <figure>
-            <a href="assets/esign/A4.jpg" target="_blank" rel="noopener"><img src="assets/esign/A4.jpg" alt="Bước A4: Vào Cài đặt chung" loading="lazy"></a>
+            <img src="assets/esign/A4.jpg" alt="Bước A4: Vào Cài đặt chung" loading="lazy">
             <figcaption><strong>A4. Vào Cài đặt chung</strong><br>Mở <strong>Cài đặt</strong> của iPhone, bấm <strong>Cài đặt chung</strong>.</figcaption>
           </figure>
           <figure>
-            <a href="assets/esign/A5.jpg" target="_blank" rel="noopener"><img src="assets/esign/A5.jpg" alt="Bước A5: Vào Quản lý VPN &amp; thiết bị" loading="lazy"></a>
+            <img src="assets/esign/A5.jpg" alt="Bước A5: Vào Quản lý VPN &amp; thiết bị" loading="lazy">
             <figcaption><strong>A5. Vào Quản lý VPN &amp; thiết bị</strong><br>Kéo xuống gần cuối, bấm <strong>Quản lý VPN &amp; thiết bị</strong>.</figcaption>
           </figure>
           <figure>
-            <a href="assets/esign/A6.jpg" target="_blank" rel="noopener"><img src="assets/esign/A6.jpg" alt="Bước A6: Bấm tên chứng chỉ" loading="lazy"></a>
+            <img src="assets/esign/A6.jpg" alt="Bước A6: Bấm tên chứng chỉ" loading="lazy">
             <figcaption><strong>A6. Bấm tên chứng chỉ</strong><br>Tên phải <strong>đúng như nơi bán đã báo</strong>. Ra tên một công ty lạ thì dừng lại.</figcaption>
           </figure>
           <figure>
-            <a href="assets/esign/A7.jpg" target="_blank" rel="noopener"><img src="assets/esign/A7.jpg" alt="Bước A7: Bấm Tin cậy" loading="lazy"></a>
+            <img src="assets/esign/A7.jpg" alt="Bước A7: Bấm Tin cậy" loading="lazy">
             <figcaption><strong>A7. Bấm Tin cậy</strong><br>Bấm dòng <strong>Tin cậy</strong> màu xanh, rồi xác nhận.</figcaption>
           </figure>
           <figure>
-            <a href="assets/esign/A8.jpg" target="_blank" rel="noopener"><img src="assets/esign/A8.jpg" alt="Bước A8: Mở lại ESign" loading="lazy"></a>
+            <img src="assets/esign/A8.jpg" alt="Bước A8: Mở lại ESign" loading="lazy">
             <figcaption><strong>A8. Mở lại ESign</strong><br>Bấm vào ESign, bấm <strong>đồng ý</strong>. Tới đây là ESign đã chạy được.</figcaption>
           </figure>
           <figure>
-            <a href="assets/esign/A9.jpg" target="_blank" rel="noopener"><img src="assets/esign/A9.jpg" alt="Bước A9: Nhập chứng chỉ" loading="lazy"></a>
+            <img src="assets/esign/A9.jpg" alt="Bước A9: Nhập chứng chỉ" loading="lazy">
             <figcaption><strong>A9. Nhập chứng chỉ</strong><br>Bấm <strong>•••</strong>, nhập hai tệp nơi bán gửi. Bấm vào tệp <strong>.p12</strong>, chọn <strong>nhập quản lý chứng chỉ</strong>, gõ mật khẩu.</figcaption>
           </figure>
       </div>
@@ -431,15 +433,15 @@
       <h3 class="shot-title">B1 · Tải game về máy</h3>
       <div class="shots">
           <figure>
-            <a href="assets/esign/buoc_01.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_01.jpg" alt="Bước 1: Tải tệp game" loading="lazy"></a>
+            <img src="assets/esign/buoc_01.jpg" alt="Bước 1: Tải tệp game" loading="lazy">
             <figcaption><strong>1. Tải tệp game</strong><br>Mở trang này bằng <strong>Safari</strong>, bấm <strong>Bước 2: Tải game</strong>.</figcaption>
           </figure>
           <figure>
-            <a href="assets/esign/buoc_02.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_02.jpg" alt="Bước 2: Xác nhận tải" loading="lazy"></a>
+            <img src="assets/esign/buoc_02.jpg" alt="Bước 2: Xác nhận tải" loading="lazy">
             <figcaption><strong>2. Xác nhận tải</strong><br>Bấm <strong>Tải về</strong>.</figcaption>
           </figure>
           <figure>
-            <a href="assets/esign/buoc_03.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_03.jpg" alt="Bước 3: Mở chỗ chứa tệp" loading="lazy"></a>
+            <img src="assets/esign/buoc_03.jpg" alt="Bước 3: Mở chỗ chứa tệp" loading="lazy">
             <figcaption><strong>3. Mở chỗ chứa tệp</strong><br>Đợi tải xong, mở danh sách <strong>Bản tải về</strong> của Safari rồi bấm <strong>kính lúp</strong> cạnh tệp game.</figcaption>
           </figure>
       </div>
@@ -447,15 +449,15 @@
       <h3 class="shot-title">B2 · Đưa game vào ESign</h3>
       <div class="shots">
           <figure>
-            <a href="assets/esign/buoc_04.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_04.jpg" alt="Bước 4: Nhấn giữ tệp" loading="lazy"></a>
+            <img src="assets/esign/buoc_04.jpg" alt="Bước 4: Nhấn giữ tệp" loading="lazy">
             <figcaption><strong>4. Nhấn giữ tệp</strong><br>Nhấn giữ tệp game, chọn <strong>Mở bằng</strong>.</figcaption>
           </figure>
           <figure>
-            <a href="assets/esign/buoc_05.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_05.jpg" alt="Bước 5: Chọn ESign" loading="lazy"></a>
+            <img src="assets/esign/buoc_05.jpg" alt="Bước 5: Chọn ESign" loading="lazy">
             <figcaption><strong>5. Chọn ESign</strong><br>Bấm <strong>ESign</strong>. ESign tự mở và nhận tệp.</figcaption>
           </figure>
           <figure>
-            <a href="assets/esign/buoc_06.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_06.jpg" alt="Bước 6: Nhập vào thư viện" loading="lazy"></a>
+            <img src="assets/esign/buoc_06.jpg" alt="Bước 6: Nhập vào thư viện" loading="lazy">
             <figcaption><strong>6. Nhập vào thư viện</strong><br>Bấm vào tệp game, chọn <strong>Nhập vào thư viện</strong>.</figcaption>
           </figure>
       </div>
@@ -463,19 +465,19 @@
       <h3 class="shot-title">B3 · Ký và cài</h3>
       <div class="shots">
           <figure>
-            <a href="assets/esign/buoc_07.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_07.jpg" alt="Bước 7: Chọn Ký" loading="lazy"></a>
+            <img src="assets/esign/buoc_07.jpg" alt="Bước 7: Chọn Ký" loading="lazy">
             <figcaption><strong>7. Chọn Ký</strong><br>Sang mục <strong>Ứng dụng</strong> ở dưới, bấm vào game, chọn <strong>Ký</strong>.</figcaption>
           </figure>
           <figure>
-            <a href="assets/esign/buoc_08.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_08.jpg" alt="Bước 8: Kiểm chứng chỉ rồi ký" loading="lazy"></a>
+            <img src="assets/esign/buoc_08.jpg" alt="Bước 8: Kiểm chứng chỉ rồi ký" loading="lazy">
             <figcaption><strong>8. Kiểm chứng chỉ rồi ký</strong><br>Ô <strong>Chọn chứng chỉ</strong> phải là chứng chỉ riêng của bạn. Đừng đổi mã ở ô Bundle. Bấm <strong>Chữ ký</strong>.</figcaption>
           </figure>
           <figure>
-            <a href="assets/esign/buoc_09.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_09.jpg" alt="Bước 9: Bấm Cài đặt" loading="lazy"></a>
+            <img src="assets/esign/buoc_09.jpg" alt="Bước 9: Bấm Cài đặt" loading="lazy">
             <figcaption><strong>9. Bấm Cài đặt</strong><br>Đợi hiện “Đã hoàn tất”, bấm <strong>Cài đặt</strong>.</figcaption>
           </figure>
           <figure>
-            <a href="assets/esign/buoc_10.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_10.jpg" alt="Bước 10: Đồng ý cài" loading="lazy"></a>
+            <img src="assets/esign/buoc_10.jpg" alt="Bước 10: Đồng ý cài" loading="lazy">
             <figcaption><strong>10. Đồng ý cài</strong><br>iPhone hỏi lại, bấm <strong>Cài đặt</strong> lần nữa.</figcaption>
           </figure>
       </div>
@@ -483,15 +485,15 @@
       <h3 class="shot-title">B4 · Mở game</h3>
       <div class="shots">
           <figure>
-            <a href="assets/esign/buoc_11.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_11.jpg" alt="Bước 11: Mở game" loading="lazy"></a>
+            <img src="assets/esign/buoc_11.jpg" alt="Bước 11: Mở game" loading="lazy">
             <figcaption><strong>11. Mở game</strong><br>Ra màn hình chính, đợi biểu tượng hiện đủ rồi bấm vào.</figcaption>
           </figure>
           <figure>
-            <a href="assets/esign/buoc_12.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_12.jpg" alt="Bước 12: Đợi tải dữ liệu" loading="lazy"></a>
+            <img src="assets/esign/buoc_12.jpg" alt="Bước 12: Đợi tải dữ liệu" loading="lazy">
             <figcaption><strong>12. Đợi tải dữ liệu</strong><br>Lần đầu game tải khoảng 1,35 GB, nên dùng Wi-Fi. Lỡ thoát thì lần sau tải tiếp.</figcaption>
           </figure>
           <figure>
-            <a href="assets/esign/buoc_13.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_13.jpg" alt="Bước 13: Vào chơi" loading="lazy"></a>
+            <img src="assets/esign/buoc_13.jpg" alt="Bước 13: Vào chơi" loading="lazy">
             <figcaption><strong>13. Vào chơi</strong><br>Bấm <strong>Bắt đầu trò chơi</strong>.</figcaption>
           </figure>
       </div>
