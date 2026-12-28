@@ -368,6 +368,19 @@
       font-size: 12.5px;
       color: var(--ink-2);
     }
+    /* Hướng dẫn từng hình */
+    .shot-title { margin: 22px 0 4px; font-size: 18px; }
+    .shots {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr));
+      gap: 12px;
+      margin-top: 12px;
+      align-items: start;
+    }
+    .shots figure { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+    .shots img { width: 100%; display: block; }
+    .shots figcaption { padding: 10px 12px; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); }
+    @media (max-width: 560px) { .shots { grid-template-columns: 1fr; } .shots img { max-width: 320px; margin: 0 auto; } }
     /* Integrity + FAQ */
     .hash-box {
       background: var(--paper-soft);
@@ -470,7 +483,7 @@
           <a class="btn btn-primary" href="https://github.com/chipop5/kvgh-ios-releases/releases/download/ios-v1.0.17-b307/KiemVongGiangHo_v1.0.17_b307.ipa">Tải tệp .ipa (60,2 MB)</a>
         </div>
         <p class="cta-hint">
-          Bấm <strong>Mở thẳng bằng SideStore</strong> nếu iPhone đã có SideStore. Chưa có SideStore? <a href="#buoc-1-sidestore" style="color:var(--jade);font-weight:700">Tải bộ cài SideStore (iloader) &amp; xem hướng dẫn Cách 1 miễn phí 100%</a> ngay bên dưới (chỉ cần máy tính cho lần cài đầu).
+          Bấm <strong>Mở thẳng bằng SideStore</strong> nếu iPhone đã có SideStore. Chưa có SideStore? <a href="#buoc-1-sidestore" style="color:var(--jade);font-weight:700">Tải bộ cài SideStore (iloader) &amp; xem hướng dẫn Cách 1 miễn phí 100%</a> ngay bên dưới (chỉ cần máy tính cho lần cài đầu). Có chứng chỉ riêng? <a href="#esign-tung-hinh" data-open="panel-feather" style="color:var(--jade);font-weight:700">Xem cách cài bằng ESign từng hình</a>.
         </p>
       </div>
       <div class="hero-media">
@@ -637,6 +650,70 @@
             </div>
           </li>
         </ol>
+
+        <h3 id="esign-tung-hinh" class="shot-title">Cài bằng ESign: làm theo từng hình</h3>
+        <p class="section-sub">Cần có sẵn ESign và chứng chỉ riêng đã nhập vào ESign. Chỗ cần bấm được khoanh đỏ, chạm vào hình để xem lớn.</p>
+        <div class="shots">
+          <figure>
+            <a href="assets/esign/buoc_01.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_01.jpg" alt="Bước 1: Tải tệp game" loading="lazy"></a>
+            <figcaption><strong>1. Tải tệp game</strong><br>Mở trang này bằng <strong>Safari</strong>, bấm <strong>Tải tệp .ipa</strong>. Nếu iPhone hỏi “Mở trong GitHub?” thì bấm <strong>Hủy</strong>.</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/esign/buoc_02.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_02.jpg" alt="Bước 2: Xác nhận tải" loading="lazy"></a>
+            <figcaption><strong>2. Xác nhận tải</strong><br>Bấm <strong>Tải về</strong>.</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/esign/buoc_03.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_03.jpg" alt="Bước 3: Mở chỗ chứa tệp" loading="lazy"></a>
+            <figcaption><strong>3. Mở chỗ chứa tệp</strong><br>Đợi tải xong, mở danh sách <strong>Bản tải về</strong> của Safari rồi bấm <strong>kính lúp</strong> cạnh tệp game.</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/esign/buoc_04.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_04.jpg" alt="Bước 4: Nhấn giữ tệp" loading="lazy"></a>
+            <figcaption><strong>4. Nhấn giữ tệp</strong><br>Nhấn giữ tệp game, chọn <strong>Mở bằng</strong>.</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/esign/buoc_05.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_05.jpg" alt="Bước 5: Chọn ESign" loading="lazy"></a>
+            <figcaption><strong>5. Chọn ESign</strong><br>Bấm <strong>ESign</strong>. ESign tự mở và nhận tệp.</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/esign/buoc_06.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_06.jpg" alt="Bước 6: Nhập vào thư viện" loading="lazy"></a>
+            <figcaption><strong>6. Nhập vào thư viện</strong><br>Bấm vào tệp game, chọn <strong>Nhập vào thư viện</strong>.</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/esign/buoc_07.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_07.jpg" alt="Bước 7: Chọn Ký" loading="lazy"></a>
+            <figcaption><strong>7. Chọn Ký</strong><br>Sang mục <strong>Ứng dụng</strong> ở dưới, bấm vào game, chọn <strong>Ký</strong>.</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/esign/buoc_08.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_08.jpg" alt="Bước 8: Kiểm chứng chỉ rồi ký" loading="lazy"></a>
+            <figcaption><strong>8. Kiểm chứng chỉ rồi ký</strong><br>Ô <strong>Chọn chứng chỉ</strong> phải là chứng chỉ riêng của bạn. Đừng đổi mã ở ô Bundle. Bấm <strong>Chữ ký</strong>.</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/esign/buoc_09.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_09.jpg" alt="Bước 9: Bấm Cài đặt" loading="lazy"></a>
+            <figcaption><strong>9. Bấm Cài đặt</strong><br>Đợi hiện “Đã hoàn tất”, bấm <strong>Cài đặt</strong>.</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/esign/buoc_10.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_10.jpg" alt="Bước 10: Đồng ý cài" loading="lazy"></a>
+            <figcaption><strong>10. Đồng ý cài</strong><br>iPhone hỏi lại, bấm <strong>Cài đặt</strong> lần nữa.</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/esign/buoc_11.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_11.jpg" alt="Bước 11: Mở game" loading="lazy"></a>
+            <figcaption><strong>11. Mở game</strong><br>Ra màn hình chính, đợi biểu tượng hiện đủ rồi bấm vào.</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/esign/buoc_12.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_12.jpg" alt="Bước 12: Đợi tải dữ liệu" loading="lazy"></a>
+            <figcaption><strong>12. Đợi tải dữ liệu</strong><br>Lần đầu game tải khoảng 1,35 GB, nên dùng Wi-Fi. Lỡ thoát thì lần sau tải tiếp.</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/esign/buoc_13.jpg" target="_blank" rel="noopener"><img src="assets/esign/buoc_13.jpg" alt="Bước 13: Vào chơi" loading="lazy"></a>
+            <figcaption><strong>13. Vào chơi</strong><br>Bấm <strong>Bắt đầu trò chơi</strong>.</figcaption>
+          </figure>
+        </div>
+        <div class="notice-box paid" style="margin-top:16px">
+          <strong>Thấy màn hình “Sẵn sàng cài đặt hồ sơ” ghi tên một công ty lạ?</strong> Đó là chứng chỉ của công ty khác, không phải của bạn. Bấm <strong>Không cài đặt</strong>: Apple thu hồi lúc nào là ESign và game ngừng mở lúc đó, cài lại có thể mất nhân vật.
+          <div class="shots" style="margin-top:12px">
+            <figure><img src="assets/esign/canh_bao_1.jpg" alt="Màn hình Sẵn sàng cài đặt hồ sơ ghi tên một công ty lạ" loading="lazy"><figcaption>Màn hình hỏi cài hồ sơ của một công ty lạ</figcaption></figure>
+            <figure><img src="assets/esign/canh_bao_2.jpg" alt="Hộp hỏi có chắc muốn cài đặt hồ sơ của một công ty lạ" loading="lazy"><figcaption>Chọn <strong>Không cài đặt</strong></figcaption></figure>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -707,6 +784,15 @@
       tabs.forEach(function (b) {
         b.addEventListener('click', function () { activate(b.getAttribute('data-target')); });
       });
+      function openTo(targetId, anchor) {
+        activate(targetId);
+        var el = document.getElementById(anchor);
+        if (el) el.scrollIntoView();
+      }
+      Array.prototype.slice.call(document.querySelectorAll('[data-open]')).forEach(function (a) {
+        a.addEventListener('click', function (e) { e.preventDefault(); openTo(a.getAttribute('data-open'), 'esign-tung-hinh'); });
+      });
+      if (location.hash === '#esign-tung-hinh') openTo('panel-feather', 'esign-tung-hinh');
       var toast = document.getElementById('toast');
       var timer;
       function showToast(msg) {
