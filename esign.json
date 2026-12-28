@@ -1,0 +1,25 @@
+{
+  "name": "Kiếm Võng Giang Hồ iOS",
+  "identifier": "com.chipop.kiemvonggiangho.ios.source",
+  "sourceURL": "https://chipop5.github.io/kvgh-ios-releases/esign.json",
+  "apps": [
+    {
+      "name": "Kiếm Võng Giang Hồ",
+      "bundleIdentifier": "com.chipop.kiemvonggiangho.ios",
+      "developerName": "Kiếm Võng Giang Hồ",
+      "subtitle": "Võ lâm 3D offline trọn vẹn · Đủ 10 phái, cốt truyện, phó bản & LAN",
+      "localizedDescription": "Bản cài trực tiếp Kiếm Võng Giang Hồ cho iPhone/iPad (iOS 15+).\n\n• Đầy đủ toàn bộ tính năng: 10 môn phái, Kiếm Vũ, Tiên Nhân, Giáng Trần Ký 73 cảnh, phó bản, Tống Kim, Boss Hoàng Kim, Hảo Hữu, Hội Viên, phòng LAN.\n• Lần mở đầu tự tải dữ liệu (~1,35 GB qua Wi-Fi), sau đó tự cập nhật tính năng mới trong game.\n• LƯU Ý: Khi có bản mới hãy cài đè trực tiếp, tuyệt đối không xóa ứng dụng cũ để giữ nguyên nhân vật.",
+      "iconURL": "https://chipop5.github.io/kvgh-ios-releases/assets/icon.png",
+      "tintColor": "#9A6B16",
+      "screenshotURLs": [
+        "https://chipop5.github.io/kvgh-ios-releases/assets/preview_title.jpg",
+        "https://chipop5.github.io/kvgh-ios-releases/assets/preview_gameplay.jpg"
+      ],
+      "version": "1.0.17",
+      "versionDate": "2026-12-28T00:00:00+07:00",
+      "versionDescription": "Bản v1.0.17 (Build #307): tối ưu dung lượng 60,2 MB, tải dữ liệu nối tiếp chống đứt mạng, sửa túi đồ không đè nhau, hỗ trợ xuất/nhập tệp nhân vật .kvghsave, tự động cập nhật OTA.",
+      "size": 63077619,
+      "downloadURL": "https://github.com/chipop5/kvgh-ios-releases/releases/download/ios-v1.0.17-b307/KiemVongGiangHo_v1.0.17_b307.ipa"
+    }
+  ]
+}
